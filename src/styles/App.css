@@ -1,0 +1,32 @@
+
+.navbar {
+  display: flex;
+  justify-content: flex-end;
+  gap:20px;
+  align-items: right;
+
+  background-color: #0d1932;
+  padding: 20px 30px;
+}
+
+.navbar a {
+  color: white;
+  text-decoration: none;
+  font-size: 18px;
+}
+
+.intro {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 40px;
+}
+
+.intro-text {
+  flex: 1;
+}
+
+.intro img {
+  width: 40%;
+  height: auto;
+}

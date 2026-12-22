@@ -1,0 +1,87 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700;800&display=swap');
+
+/* GLOBAL SETTINGS */
+
+:root {
+  font-family: "Montserrat", sans-serif;
+  color: #ffffff;
+  background: #05101a;
+
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 150px;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  background: #05101a;
+  font-family: "Montserrat", sans-serif;
+}
+
+/* FULL WIDTH APPLICATION */
+
+html body #root {
+  width: 100%;
+  max-width: none;
+  min-height: 100svh;
+
+  margin: 0;
+  padding: 0;
+  border: none;
+
+  display: block;
+  text-align: left;
+}
+
+main,
+#main-content {
+  width: 100%;
+  min-width: 0;
+  border: none;
+}
+
+/* TYPOGRAPHY */
+
+h1,
+h2,
+h3,
+p {
+  margin-top: 0;
+}
+
+h1,
+h2,
+h3 {
+  font-family: "Montserrat", sans-serif;
+}
+
+img,
+video {
+  max-width: 100%;
+}
+
+a:focus-visible,
+button:focus-visible {
+  outline: 3px solid #f2c626;
+  outline-offset: 4px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
