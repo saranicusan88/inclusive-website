@@ -1,0 +1,747 @@
+
+/* =====================================
+   ASST VEST - FEATURES PAGE
+   ===================================== */
+
+.features-page {
+  --bg: #10151b;
+  --bg-secondary: #10151b;
+  --text: #ffffff;
+  --text-secondary: #c8d0d8;
+  --text-muted: #9daab6;
+  --yellow: #f2c626;
+  --green: #be9ef0;
+  --border: rgba(255,255,255,0.2);
+
+  min-height: 100vh;
+  padding: 165px 0 110px;
+
+  background: var(--bg);
+  color: var(--text);
+
+  font-family: "Montserrat", sans-serif;
+  text-align: left;
+}
+
+.features-page *,
+.features-page *::before,
+.features-page *::after {
+  box-sizing: border-box;
+}
+
+.features-container {
+  width: min(100% - 72px, 1280px);
+  margin: 0 auto;
+}
+
+/* =====================================
+   HERO
+   ===================================== */
+
+.features-hero {
+  max-width: 820px;
+  margin-bottom: 55px;
+}
+
+.features-eyebrow {
+  display: block;
+  margin-bottom: 20px;
+
+  color: var(--yellow);
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+}
+
+.features-hero h1 {
+  margin: 0 0 26px;
+
+  color: #ffffff;
+  font-size: clamp(40px, 5vw, 68px);
+  font-weight: 700;
+  line-height: 1.15;
+  letter-spacing: -1px;
+}
+
+.features-hero h1 span,
+.features-wearable h2 span {
+  color:#be9ef0;
+}
+
+.features-hero p {
+  max-width: 740px;
+  margin: 0;
+
+  color: var(--text-secondary);
+  font-size: 19px;
+  line-height: 1.8;
+}
+
+/* =====================================
+   SECTION HEADINGS
+   ===================================== */
+
+.features-section-heading {
+  max-width: 850px;
+  margin-bottom: 58px;
+}
+
+.features-section-heading h2 {
+  margin: 0 0 18px;
+
+  color: #ffffff;
+  font-size: clamp(32px, 4vw, 46px);
+  font-weight: 700;
+  line-height: 1.2;
+}
+
+.features-section-heading p {
+  max-width: 720px;
+  margin: 0;
+
+  color: var(--text-secondary);
+  font-size: 17px;
+  line-height: 1.8;
+}
+
+/* =====================================
+   MANUAL LAYOUT
+   ===================================== */
+
+.features-guide {
+  margin-bottom: 145px;
+}
+
+.features-guide-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 440px;
+  gap: 6px;
+  align-items: start;
+  margin-top: 12px;
+}
+
+.features-guide-text {
+  min-width: 0;
+}
+
+/* =====================================
+   MANUAL SECTIONS
+   ===================================== */
+
+.features-guide-part {
+  padding-bottom: 64px;
+  margin-bottom: 65px;
+  border-bottom: 1px solid var(--border);
+}
+
+.features-guide-text > .features-guide-part:first-child {
+  padding-top: 64px;
+  border-top: 1px solid var(--border);
+}
+
+.features-guide-part:last-child {
+  margin-bottom: 0;
+  padding-bottom: 0;
+  border-bottom: none;
+}
+
+.features-step-number {
+  display: block;
+  margin-bottom: 19px;
+
+  color: var(--green);
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 1.3px;
+}
+
+.features-guide-part h3 {
+  margin: 0 0 24px;
+
+  color: #ffffff;
+  font-size: clamp(27px, 3vw, 36px);
+  font-weight: 700;
+  line-height: 1.25;
+}
+
+.features-guide-part > p {
+  margin: 0 0 22px;
+
+  color: var(--text-secondary);
+  font-size: 16px;
+  line-height: 1.9;
+}
+
+/* =====================================
+   MOTOR POSITIONS
+   ===================================== */
+
+.features-motors-list {
+  margin: 35px 0;
+  padding: 0;
+  list-style: none;
+  border-top: 1px solid var(--border);
+}
+
+.features-motors-list li {
+  padding: 26px 0;
+  border-bottom: 1px solid var(--border);
+}
+
+.features-motors-list h4 {
+  margin: 0 0 10px;
+
+  color: #ffffff;
+  font-size: 22px;
+  font-weight: 600;
+}
+
+.features-motor-labels {
+  margin: 0 0 12px !important;
+
+  color: var(--yellow) !important;
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.features-motor-labels span {
+  padding: 0 10px;
+  color: var(--text-muted);
+}
+
+.features-motors-list li > p:last-child {
+  margin: 0;
+
+  color: var(--text-secondary);
+  font-size: 15px;
+  line-height: 1.8;
+}
+
+/* =====================================
+   SENSOR INFORMATION
+   ===================================== */
+
+.features-subheading {
+  margin: 36px 0 20px;
+
+  color: #ffffff;
+  font-size: 20px;
+  font-weight: 600;
+}
+
+.features-sensor-list {
+  margin: 0 0 27px;
+  border-top: 1px solid var(--border);
+}
+
+.features-sensor-list > div {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+
+  padding: 18px 4px;
+  border-bottom: 1px solid var(--border);
+}
+
+.features-sensor-list dt {
+  color: var(--text-secondary);
+  font-size: 16px;
+}
+
+.features-sensor-list dd {
+  margin: 0;
+
+  color: var(--yellow);
+  font-size: 16px;
+  font-weight: 700;
+}
+
+.features-small-note {
+  margin: 26px 0 !important;
+  padding-left: 18px;
+
+  border-left: 3px solid var(--green);
+
+  color: var(--text-muted) !important;
+  font-size: 14px !important;
+  line-height: 1.8 !important;
+}
+
+/* =====================================
+   SCENARIOS
+   ===================================== */
+
+.features-scenarios {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  margin: 35px 0;
+}
+
+.features-scenario {
+  background: var(--bg-secondary);
+  border: 1px solid var(--border);
+  border-radius: 0;
+}
+
+.features-scenario summary {
+  display: list-item;
+  padding: 24px 24px 24px 38px;
+
+  color: #ffffff;
+  font-size: 18px;
+  font-weight: 600;
+  line-height: 1.5;
+
+  cursor: pointer;
+}
+
+.features-scenario summary::marker {
+  color: var(--yellow);
+}
+
+.features-scenario summary:hover {
+  background: #10151b;
+}
+
+.features-scenario summary:focus-visible {
+  outline: 3px solid var(--yellow);
+  outline-offset: -5px;
+}
+
+.features-scenario[open] {
+  border-color: var(--green);
+}
+
+.features-scenario-number {
+  display: inline-block;
+  margin-right: 17px;
+
+  color: var(--yellow);
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.features-scenario-title {
+  color: #ffffff;
+}
+
+.features-scenario-content {
+  padding: 0 24px 30px;
+}
+
+.features-scenario-content > p {
+  margin: 0 0 24px;
+
+  color: var(--text-secondary);
+  font-size: 15px;
+  line-height: 1.8;
+}
+
+/* Image slot inside scenarios */
+
+.features-scenario-image {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  margin-bottom: 25px;
+
+  background: #10151b;
+  border: 1px solid var(--border);
+  border-radius: 0;
+}
+
+.features-scenario-image span {
+  padding: 15px;
+  color: var(--text-muted);
+  font-size: 13px;
+  text-align: center;
+}
+
+/* Scenario explanations */
+
+.features-scenario-details {
+  margin: 0;
+}
+
+.features-scenario-details > div {
+  padding: 17px 0;
+  border-top: 1px solid var(--border);
+}
+
+.features-scenario-details dt {
+  margin-bottom: 9px;
+
+  color: var(--yellow);
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.features-scenario-details dd {
+  margin: 0;
+
+  color: var(--text-secondary);
+  font-size: 15px;
+  line-height: 1.8;
+}
+
+/* =====================================
+   STICKY VEST IMAGE
+   ===================================== */
+
+.features-guide-aside {
+  position: sticky;
+  top: 125px;
+  align-self: start;
+}
+
+.features-vest-figure {
+  margin: 0;
+}
+
+.features-vest-image {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  width: 100%;
+  min-height: 460px;
+
+  background: #10151b;
+  border: 1px solid var(--border);
+  border-radius: 0;
+}
+
+.features-vest-image span {
+  max-width: 240px;
+  padding: 20px;
+
+  color: var(--text-muted);
+  font-size: 16px;
+  text-align: center;
+  line-height: 1.7;
+}
+
+.features-vest-figure figcaption {
+  margin-top: 18px;
+
+  color: var(--text-muted);
+  font-size: 14px;
+  line-height: 1.7;
+}
+
+/* Real image, when added later */
+
+.features-vest-photo {
+  display: block;
+  width: 100%;
+  height: auto;
+  max-height: 600px;
+  object-fit: contain;
+}
+
+/* =====================================
+   WEARABLE DESIGN
+   ===================================== */
+
+.features-wearable {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 500px;
+  gap: 65px;
+  align-items: center;
+
+  padding-top: 95px;
+  border-top: 1px solid var(--border);
+}
+
+.features-wearable h2 {
+  margin: 0 0 27px;
+
+  color: #ffffff;
+  font-size: clamp(33px, 4vw, 49px);
+  line-height: 1.2;
+  font-weight: 700;
+}
+
+.features-wearable-content > p {
+  margin: 0 0 22px;
+
+  color: var(--text-secondary);
+  font-size: 17px;
+  line-height: 1.85;
+}
+
+.features-wearable-list {
+  margin: 30px 0 38px;
+  padding-left: 24px;
+}
+
+.features-wearable-list li {
+  margin-bottom: 14px;
+
+  color: var(--text-secondary);
+  font-size: 16px;
+  line-height: 1.8;
+}
+
+.features-wearable-list li::marker {
+  color: var(--yellow);
+}
+
+/* Same button style as Home */
+
+.features-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+
+  min-height: 54px;
+  padding: 15px 32px;
+
+  background: var(--yellow);
+  color: #10151b;
+
+  border: 0;
+  border-radius: 999px;
+
+  font-family: "Montserrat", sans-serif;
+  font-size: 15px;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.features-button:hover {
+  background: #ffda4f;
+}
+
+.features-button:focus-visible {
+  outline: 3px solid #ffffff;
+  outline-offset: 4px;
+}
+
+/* Wearable image slot */
+
+.features-layers-figure {
+  margin: 0;
+}
+
+.features-layers-image {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  width: 100%;
+  aspect-ratio: 4 / 3;
+
+  background: #10151b;
+  border: 1px solid var(--border);
+  border-radius: 0;
+}
+
+.features-layers-image span {
+  padding: 20px;
+
+  color: var(--text-muted);
+  font-size: 16px;
+  text-align: center;
+}
+
+.features-layers-figure figcaption {
+  margin-top: 18px;
+
+  color: var(--text-muted);
+  font-size: 14px;
+  line-height: 1.7;
+}
+
+/* =====================================
+   FINAL NOTE
+   ===================================== */
+
+.features-final-note {
+  max-width: 850px;
+  margin-top: 115px;
+  padding-top: 45px;
+
+  border-top: 1px solid var(--border);
+}
+
+.features-final-note h2 {
+  margin: 0 0 20px;
+
+  color: #ffffff;
+  font-size: clamp(28px, 3vw, 39px);
+}
+
+.features-final-note p {
+  margin: 0;
+
+  color: var(--text-secondary);
+  font-size: 17px;
+  line-height: 1.85;
+}
+
+/* =====================================
+   TABLET
+   ===================================== */
+
+@media (max-width: 1050px) {
+  .features-guide-layout,
+  .features-wearable {
+    grid-template-columns: 1fr;
+    gap: 45px;
+  }
+
+  .features-guide-aside {
+    position: static;
+    max-width: 620px;
+  }
+
+  .features-vest-image {
+    min-height: 380px;
+  }
+}
+
+/* =====================================
+   MOBILE
+   ===================================== */
+
+@media (max-width: 700px) {
+  .features-page {
+    padding: 135px 0 80px;
+  }
+
+  .features-container {
+    width: calc(100% - 36px);
+  }
+
+  .features-hero {
+    margin-bottom: 75px;
+  }
+
+  .features-hero h1 {
+    font-size: clamp(36px, 8vw, 49px);
+  }
+
+  .features-hero p {
+    font-size: 16px;
+  }
+
+  .features-section-heading {
+    margin-bottom: 38px;
+  }
+
+  .features-guide {
+    margin-bottom: 80px;
+  }
+
+  .features-guide-part {
+    margin-bottom: 48px;
+    padding-bottom: 45px;
+  }
+
+  .features-scenario summary {
+    padding: 19px 16px 19px 30px;
+    font-size: 16px;
+  }
+
+  .features-scenario-number {
+    margin-right: 9px;
+  }
+
+  .features-scenario-content {
+    padding: 0 17px 22px;
+  }
+
+  .features-vest-image {
+    min-height: 300px;
+  }
+
+  .features-wearable {
+    padding-top: 65px;
+  }
+
+  .features-wearable-content > p,
+  .features-final-note p {
+    font-size: 16px;
+  }
+
+  .features-final-note {
+    margin-top: 75px;
+  }
+}
+
+
+/* GHID SIMPLU AL VIBRATIILOR */
+
+.features-vibration-guide {
+  margin: 35px 0;
+}
+
+.features-vibration-guide > div {
+  padding: 19px 0;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.18);
+}
+
+.features-vibration-guide > div:first-child {
+  border-top: 1px solid rgba(255, 255, 255, 0.18);
+}
+
+.features-vibration-guide strong {
+  display: block;
+  margin-bottom: 7px;
+
+  color: #f2c626;
+  font-size: 16px;
+  font-weight: 600;
+}
+
+
+/* Navigare prin manual */
+
+.features-step-nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  margin-bottom: 65px;
+}
+
+.features-step-nav a {
+  display: inline-block;
+  padding: 14px 18px;
+
+  color: #ffffff;
+  background: #10151b;
+  border: 1px solid rgba(255,255,255,0.25);
+
+  font-size: 14px;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.features-step-nav a:hover {
+  color: #f2c626;
+  border-color: #f2c626;
+}
+
+.features-step-nav a:focus-visible {
+  outline: 3px solid #f2c626;
+  outline-offset: 4px;
+}
+
+.features-guide-part {
+  scroll-margin-top: 140px;
+}
+
+.features-vibration-guide p {
+  margin: 0;
+
+  color: #ffffff;
+  font-size: 16px;
+  line-height: 1.7;
+}

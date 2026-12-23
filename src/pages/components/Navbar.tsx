@@ -18,7 +18,12 @@ function Navbar() {
   }, []);
 
   return (
+
     <header className="site-header">
+      <a href="#main-content" className="skip-link">
+        Skip to main content
+      </a>
+
       <nav className={`navbar${isScrolled ? " navbar-scrolled" : ""}`} aria-label="Main navigation">
         <NavLink  to="/" className="navbar-logo">
           ASST<span>Vest</span>

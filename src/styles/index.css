@@ -6,7 +6,7 @@
 :root {
   font-family: "Montserrat", sans-serif;
   color: #ffffff;
-  background: #05101a;
+  background: #10151b;
 
   font-synthesis: none;
   text-rendering: optimizeLegibility;
@@ -28,7 +28,7 @@ html {
 body {
   margin: 0;
   min-width: 320px;
-  background: #05101a;
+  background: #10151b;
   font-family: "Montserrat", sans-serif;
 }
 

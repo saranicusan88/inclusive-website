@@ -14,9 +14,7 @@ function Home() {
 
           {/* Left column */}
           <div className="hero-content">
-            <span className="hero-eyebrow">
-              Un pas spre o tehnologie asistiva
-            </span>
+         
 
             <h1>
               Un prototip,
@@ -50,20 +48,33 @@ function Home() {
           </div>
 
           {/* Right column - product image */}
-          <div className="hero-visual">
-            <div className="hero-image-placeholder">
-              <img src={vestImage} alt="Vesta asistiva ASST Vest" />
-            </div>
-            <div className="hero-visual-description">
-              <span>DESCRIEREA IMAGINII</span>
-              <p>
-                In poza este expusa vesta ASST, cu circuitul electronic si senzorii vizibili.
-              </p>
-            </div>
-          </div>
+          
+          {/* Product image with accessible description */}
+
+      <figure className="hero-visual">
+
+        <div className="hero-image-placeholder">
+          <img
+            src={vestImage}
+            alt="Prototipul vestei asistive ASST Vest."
+          />
+        </div>
+
+        <figcaption className="hero-visual-description">
+          <span>DESCRIEREA IMAGINII</span>
+
+          <p>
+            Fotografia prezintă prototipul ASST Vest,
+            cu senzorii și componentele electronice
+            vizibile pe suprafața vestei.
+          </p>
+        </figcaption>
+
+      </figure>
 
         </div>
       </section>
+
 
       {/* VIDEO SECTION */}
       <section className="home-demo" id="demo">

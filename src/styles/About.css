@@ -1,0 +1,498 @@
+
+/* =========================================
+   ASST VEST - ABOUT PAGE
+   ========================================= */
+
+.about-page {
+  --about-bg: #10151b;
+  --about-panel: #10151b;
+  --about-text: #ffffff;
+  --about-secondary: #c8d0d8;
+  --about-muted: #9daab6;
+  --about-yellow: #f2c626;
+  --about-purple: #c5b4e9;
+  --about-border: rgba(255,255,255,0.2);
+
+  min-height: 100vh;
+  padding: 165px 0 110px;
+  background: var(--about-bg);
+  color: var(--about-text);
+  font-family: "Montserrat", sans-serif;
+  text-align: left;
+}
+
+.about-page *,
+.about-page *::before,
+.about-page *::after {
+  box-sizing: border-box;
+}
+
+.about-container {
+  width: min(100% - 72px, 1280px);
+  margin: 0 auto;
+}
+
+/* EYEBROW */
+
+.about-eyebrow {
+  display: block;
+  margin-bottom: 20px;
+  color: var(--about-yellow);
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 1.6px;
+  text-transform: uppercase;
+}
+
+/* HERO */
+
+.about-hero {
+  max-width: 850px;
+  margin-bottom: 65px;
+}
+
+.about-hero h1 {
+  margin: 0 0 28px;
+  color: #ffffff;
+  font-size: clamp(42px, 5vw, 68px);
+  font-weight: 700;
+  line-height: 1.13;
+  letter-spacing: -1px;
+}
+
+.about-hero h1 span {
+  color: var(--about-yellow);
+}
+
+.about-hero p {
+  max-width: 760px;
+  margin: 0;
+  color: var(--about-secondary);
+  font-size: 19px;
+  line-height: 1.8;
+}
+
+/* TEAM PHOTO */
+
+.about-story-photo {
+  min-width: 0;
+  margin: 0;
+  transform: translateY(40px);
+}
+
+.about-team-image {
+  display: block;
+  width: 100%;
+  aspect-ratio: 4 / 3;
+}
+
+.about-team-image {
+  object-fit: cover;
+  object-position: center;
+}
+
+.about-team-placeholder {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 20px;
+
+  background: #10151b;
+  border: 1px solid var(--about-border);
+  text-align: center;
+}
+
+.about-team-placeholder span {
+  color: var(--about-yellow);
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+
+.about-team-placeholder p {
+  max-width: 430px;
+  margin: 0;
+  padding: 0 20px;
+  color: var(--about-secondary);
+  font-size: 19px;
+  line-height: 1.7;
+}
+
+.about-story-photo figcaption {
+  margin-top: 17px;
+  color: var(--about-muted);
+  font-size: 14px;
+  line-height: 1.7;
+}
+
+/* OUR STORY */
+
+.about-story {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.1fr);
+  align-items: center;
+  gap: 64px;
+
+  padding: 85px 0 120px;
+  margin-bottom: 120px;
+  border-top: 1px solid var(--about-border);
+  border-bottom: 1px solid var(--about-border);
+}
+
+.about-story-heading h2 {
+  max-width: 460px;
+  margin: 0;
+  color: #ffffff;
+  font-size: clamp(32px, 4vw, 48px);
+  font-weight: 700;
+  line-height: 1.2;
+}
+
+.about-story-content p {
+  margin: 0 0 24px;
+  color: var(--about-secondary);
+  font-size: 17px;
+  line-height: 1.9;
+}
+
+.about-story-content p:last-child {
+  margin-bottom: 0;
+}
+
+/* SECTION HEADINGS */
+
+.about-section-heading {
+  max-width: 850px;
+  margin-bottom: 45px;
+}
+
+.about-section-heading h2 {
+  margin: 0 0 22px;
+  color: #ffffff;
+  font-size: clamp(32px, 4vw, 48px);
+  font-weight: 700;
+  line-height: 1.2;
+}
+
+.about-section-heading > p {
+  margin: 0;
+  color: var(--about-secondary);
+  font-size: 17px;
+  line-height: 1.8;
+}
+
+/* TEAM MEMBERS */
+
+.about-members {
+  margin-bottom: 125px;
+}
+
+.about-members-list {
+  width: 100%;
+}
+
+.about-member {
+  display: grid;
+  grid-template-columns: minmax(0, 0.9fr) minmax(0, 1fr);
+  align-items: center;
+  gap: 90px;
+
+  padding: 85px 0;
+  border-bottom: 1px solid var(--about-border);
+}
+
+.about-member:first-child {
+  border-top: 1px solid var(--about-border);
+}
+
+/* ALTERNEAZA POZITIA FOTOGRAFIILOR */
+
+.about-member:nth-child(even) .about-member-photo {
+  order: 2;
+}
+
+.about-member:nth-child(even) .about-member-info {
+  order: 1;
+}
+
+/* MEMBER PHOTO */
+
+.about-member-photo {
+  width: 100%;
+}
+
+.about-member-photo img,
+.about-member-placeholder {
+  display: block;
+  width: 100%;
+  aspect-ratio: 4 / 5;
+}
+
+.about-member-photo img {
+  object-fit: cover;
+  object-position: center;
+}
+
+.about-member-placeholder {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 18px;
+
+  background: #10151b;
+  border: 1px solid var(--about-border);
+  text-align: center;
+}
+
+.about-member-placeholder span {
+  color: var(--about-yellow);
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+
+.about-member-placeholder p {
+  margin: 0;
+  padding: 0 20px;
+  color: var(--about-secondary);
+  font-size: 19px;
+  font-weight: 600;
+}
+
+/* MEMBER TEXT */
+
+.about-member-number {
+  display: block;
+  margin-bottom: 22px;
+  color: var(--about-yellow);
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+}
+
+.about-member-info h3 {
+  margin: 0 0 16px;
+  color: #ffffff;
+  font-size: clamp(31px, 3.5vw, 47px);
+  font-weight: 700;
+  line-height: 1.2;
+}
+
+.about-member-role {
+  margin: 0 0 30px;
+  color: var(--about-purple);
+  font-size: 16px;
+  font-weight: 600;
+  line-height: 1.6;
+}
+
+.about-member-description {
+  max-width: 530px;
+  margin: 0 0 35px;
+  color: var(--about-secondary);
+  font-size: 17px;
+  line-height: 1.9;
+}
+
+/* EMAIL & LINKEDIN */
+
+.about-member-contact {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+}
+
+.about-member-contact a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 11px;
+
+  min-height: 49px;
+  padding: 12px 19px;
+
+  background: var(--about-panel);
+  border: 1px solid var(--about-border);
+
+  color: #ffffff;
+  font-size: 14px;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.about-member-contact a span {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+
+  min-width: 20px;
+  color: var(--about-yellow);
+  font-size: 17px;
+  font-weight: 700;
+}
+
+.about-member-contact a:hover {
+  border-color: var(--about-yellow);
+  color: var(--about-yellow);
+}
+
+.about-member-contact a:focus-visible {
+  outline: 3px solid var(--about-yellow);
+  outline-offset: 4px;
+}
+
+.about-contact-placeholder {
+  margin: 0;
+  color: var(--about-muted);
+  font-size: 14px;
+  line-height: 1.7;
+}
+
+/* FINAL CONTACT */
+
+.about-contact-section {
+  max-width: 850px;
+  padding: 75px 0 20px;
+}
+
+.about-contact-section h2 {
+  margin: 0 0 25px;
+  color: #ffffff;
+  font-size: clamp(32px, 4vw, 49px);
+  font-weight: 700;
+  line-height: 1.2;
+}
+
+.about-contact-section h2 span {
+  color: var(--about-yellow);
+}
+
+.about-contact-section > p {
+  max-width: 690px;
+  margin: 0 0 35px;
+  color: var(--about-secondary);
+  font-size: 17px;
+  line-height: 1.8;
+}
+
+.about-contact-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+
+  min-height: 54px;
+  padding: 15px 30px;
+
+  background: var(--about-yellow);
+  border-radius: 999px;
+
+  color: #10151b;
+  font-size: 15px;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.about-contact-button:hover {
+  background: #ffda4f;
+}
+
+.about-contact-button:focus-visible {
+  outline: 3px solid #ffffff;
+  outline-offset: 4px;
+}
+
+/* TABLET */
+
+@media (max-width: 1050px) {
+  .about-story {
+    gap: 45px;
+  }
+
+  .about-member {
+    gap: 45px;
+  }
+}
+
+/* MOBILE */
+
+@media (max-width: 800px) {
+  .about-page {
+    padding: 135px 0 80px;
+  }
+
+  .about-container {
+    width: calc(100% - 36px);
+  }
+
+  .about-hero {
+    margin-bottom: 45px;
+  }
+
+  .about-hero h1 {
+    font-size: clamp(37px, 8vw, 52px);
+  }
+
+  .about-hero p {
+    font-size: 16px;
+  }
+
+  .about-story {
+    grid-template-columns: 1fr;
+    gap: 30px;
+    padding: 60px 0;
+    margin-bottom: 75px;
+  }
+
+  .about-story-photo {
+    transform: none;
+  }
+
+  .about-story-content p {
+    font-size: 16px;
+  }
+
+  .about-members {
+    margin-bottom: 75px;
+  }
+
+  .about-member {
+    grid-template-columns: 1fr;
+    gap: 35px;
+    padding: 55px 0;
+  }
+
+  /* Fotografia ramane deasupra pe mobil */
+
+  .about-member:nth-child(even) .about-member-photo {
+    order: 0;
+  }
+
+  .about-member:nth-child(even) .about-member-info {
+    order: 0;
+  }
+
+  .about-member-photo {
+    max-width: 520px;
+  }
+
+  .about-member-description {
+    font-size: 16px;
+  }
+
+  .about-contact-section {
+    padding-top: 40px;
+  }
+}
+
+@media (max-width: 480px) {
+  .about-member-contact {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .about-team-placeholder p {
+    font-size: 16px;
+  }
+}
