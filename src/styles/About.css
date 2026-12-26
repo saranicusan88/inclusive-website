@@ -198,12 +198,20 @@
   align-items: center;
   gap: 90px;
 
-  padding: 85px 0;
-  border-bottom: 1px solid var(--about-border);
+  padding: 85px clamp(20px, 5vw, 72px);
+  background: var(--about-bg);
+  color: var(--about-text);
 }
 
-.about-member:first-child {
-  border-top: 1px solid var(--about-border);
+.about-member:nth-child(odd) {
+  --about-bg: #fff;
+  --about-panel: #fff;
+  --about-text: #10151b;
+  --about-secondary: #394553;
+  --about-muted: #526170;
+  --about-yellow: #805e00;
+  --about-purple: #7042a6;
+  --about-border: #aab4bf;
 }
 
 /* ALTERNEAZA POZITIA FOTOGRAFIILOR */
@@ -274,7 +282,7 @@
 
 .about-member-info h3 {
   margin: 0 0 16px;
-  color: #ffffff;
+  color: var(--about-text);
   font-size: clamp(31px, 3.5vw, 47px);
   font-weight: 700;
   line-height: 1.2;
@@ -316,7 +324,7 @@
   background: var(--about-panel);
   border: 1px solid var(--about-border);
 
-  color: #ffffff;
+  color: var(--about-text);
   font-size: 14px;
   font-weight: 600;
   text-decoration: none;
@@ -458,9 +466,9 @@
   }
 
   .about-member {
-    grid-template-columns: 1fr;
+    grid-template-columns: minmax(0, 1fr);
     gap: 35px;
-    padding: 55px 0;
+    padding: 40px 20px;
   }
 
   /* Fotografia ramane deasupra pe mobil */

@@ -14,7 +14,7 @@
   --border: rgba(255,255,255,0.2);
 
   min-height: 100vh;
-  padding: 165px 0 110px;
+  padding-top: 165px;
 
   background: var(--bg);
   color: var(--text);
@@ -110,7 +110,22 @@
    ===================================== */
 
 .features-guide {
-  margin-bottom: 145px;
+  border-block: 1px solid var(--border);
+  padding-block: clamp(55px, 7vw, 95px);
+}
+
+.features-guide-text > #pasul-1 {
+  --text: #10151b;
+  --text-secondary: #394553;
+  --text-muted: #526170;
+  --yellow: #805e00;
+  --green: #7042a6;
+  --border: #d7dde3;
+  color: var(--text);
+  padding: clamp(20px, 4vw, 48px);
+  background: white;
+  border: none;
+  border-radius: 0;
 }
 
 .features-guide-layout {
@@ -135,11 +150,6 @@
   border-bottom: 1px solid var(--border);
 }
 
-.features-guide-text > .features-guide-part:first-child {
-  padding-top: 64px;
-  border-top: 1px solid var(--border);
-}
-
 .features-guide-part:last-child {
   margin-bottom: 0;
   padding-bottom: 0;
@@ -159,7 +169,7 @@
 .features-guide-part h3 {
   margin: 0 0 24px;
 
-  color: #ffffff;
+  color: var(--text);
   font-size: clamp(27px, 3vw, 36px);
   font-weight: 700;
   line-height: 1.25;
@@ -192,7 +202,7 @@
 .features-motors-list h4 {
   margin: 0 0 10px;
 
-  color: #ffffff;
+  color: var(--text);
   font-size: 22px;
   font-weight: 600;
 }
@@ -456,7 +466,6 @@
   align-items: center;
 
   padding-top: 95px;
-  border-top: 1px solid var(--border);
 }
 
 .features-wearable h2 {
@@ -565,16 +574,15 @@
 
 .features-final-note {
   max-width: 850px;
-  margin-top: 115px;
-  padding-top: 45px;
-
+  margin-top: 95px;
+  padding-block: clamp(55px, 7vw, 95px);
   border-top: 1px solid var(--border);
 }
 
 .features-final-note h2 {
   margin: 0 0 20px;
 
-  color: #ffffff;
+  color: var(--text);
   font-size: clamp(28px, 3vw, 39px);
 }
 
@@ -613,7 +621,7 @@
 
 @media (max-width: 700px) {
   .features-page {
-    padding: 135px 0 80px;
+    padding-top: 135px;
   }
 
   .features-container {
@@ -636,9 +644,6 @@
     margin-bottom: 38px;
   }
 
-  .features-guide {
-    margin-bottom: 80px;
-  }
 
   .features-guide-part {
     margin-bottom: 48px;
@@ -685,18 +690,18 @@
 
 .features-vibration-guide > div {
   padding: 19px 0;
-  border-bottom: 1px solid rgba(255, 255, 255, 0.18);
+  border-bottom: 1px solid var(--border);
 }
 
 .features-vibration-guide > div:first-child {
-  border-top: 1px solid rgba(255, 255, 255, 0.18);
+  border-top: 1px solid var(--border);
 }
 
 .features-vibration-guide strong {
   display: block;
   margin-bottom: 7px;
 
-  color: #f2c626;
+  color: var(--yellow);
   font-size: 16px;
   font-weight: 600;
 }
@@ -730,7 +735,7 @@
 }
 
 .features-step-nav a:focus-visible {
-  outline: 3px solid #f2c626;
+  outline: 3px solid var(--green);
   outline-offset: 4px;
 }
 
@@ -741,7 +746,7 @@
 .features-vibration-guide p {
   margin: 0;
 
-  color: #ffffff;
+  color: var(--text-secondary);
   font-size: 16px;
   line-height: 1.7;
 }

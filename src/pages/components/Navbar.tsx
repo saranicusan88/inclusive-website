@@ -1,10 +1,40 @@
 
 import { NavLink } from "react-router-dom";
-import { useEffect, useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import "../../styles/Navbar.css";
 
 function Navbar() {
   const [isScrolled, setIsScrolled] = useState(false);
+  const [isOpen, setIsOpen] = useState(false);
+  const navRef = useRef<HTMLElement>(null);
+  const toggleRef = useRef<HTMLButtonElement>(null);
+
+  useEffect(() => {
+    if (!isOpen) return;
+
+    const compact = window.matchMedia("(max-width: 1100px)");
+    const close = () => setIsOpen(false);
+    const closeOutside = (event: Event) => {
+      if (event.target instanceof Node && !navRef.current?.contains(event.target)) close();
+    };
+    const onKeyDown = (event: KeyboardEvent) => {
+      if (event.key === "Escape") {
+        close();
+        toggleRef.current?.focus();
+      }
+    };
+
+    compact.addEventListener("change", close);
+    document.addEventListener("pointerdown", closeOutside);
+    document.addEventListener("focusin", closeOutside);
+    document.addEventListener("keydown", onKeyDown);
+    return () => {
+      compact.removeEventListener("change", close);
+      document.removeEventListener("pointerdown", closeOutside);
+      document.removeEventListener("focusin", closeOutside);
+      document.removeEventListener("keydown", onKeyDown);
+    };
+  }, [isOpen]);
 
   useEffect(() => {
     const updateNavbar = () => {
@@ -24,12 +54,26 @@ function Navbar() {
         Skip to main content
       </a>
 
-      <nav className={`navbar${isScrolled ? " navbar-scrolled" : ""}`} aria-label="Main navigation">
-        <NavLink  to="/" className="navbar-logo">
+      <nav ref={navRef} className={`navbar${isScrolled ? " navbar-scrolled" : ""}`} aria-label="Main navigation">
+        <NavLink to="/" className="navbar-logo" onClick={() => setIsOpen(false)}>
           ASST<span>Vest</span>
         </NavLink>
 
-        <div className="navbar-links">
+        <button
+          ref={toggleRef}
+          type="button"
+          className="navbar-toggle"
+          aria-label={isOpen ? "Close menu" : "Open menu"}
+          aria-expanded={isOpen}
+          aria-controls="navbar-links"
+          onClick={() => setIsOpen(open => !open)}
+        >
+          <span />
+          <span />
+          <span />
+        </button>
+
+        <div id="navbar-links" className="navbar-links" onClick={() => setIsOpen(false)}>
           <NavLink to="/" end>Home</NavLink>
           <NavLink to="/features">Features</NavLink>
           <NavLink to="/technology">Technical Background</NavLink>

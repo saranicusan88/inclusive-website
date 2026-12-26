@@ -1,7 +1,7 @@
 
 import { Link } from "react-router-dom";
 import "../styles/Home.css";
-import vestImage from "../assets/vest.jpeg";
+import vestImage from "../assets/vest.jpg";
 import demoVideo from "../assets/video.mp4";
 
 function Home() {
