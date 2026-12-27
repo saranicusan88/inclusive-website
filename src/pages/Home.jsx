@@ -2,6 +2,7 @@
 import { Link } from "react-router-dom";
 import "../styles/Home.css";
 import vestImage from "../assets/vest.jpg";
+import LoadingImage from "./components/LoadingImage";
 import demoVideo from "../assets/video.mp4";
 
 function Home() {
@@ -17,8 +18,8 @@ function Home() {
          
 
             <h1>
-              Un prototip,
-              <span> dornic sa fie dezvoltat.</span>
+              Un prototip
+              <span> în dezvoltare.</span>
             </h1>
 
             <h2 className="hero-subtitle">
@@ -27,22 +28,22 @@ function Home() {
 
             <div className="hero-description">
               <p>
-                ASST Vest este o vesta conceputa pentru persoanele cu dificultati de vedere pentru a evita mai bine obstacolele.
+                ASST Vest este o vestă care ajută persoanele cu dificultăți de vedere să evite obstacolele.
               </p>
               <br></br>
               <p>
-                Senzorii detecteaza obstacolele din jur si transmit informatii despre acestea prin vibratii.
+                Senzorii detectează obstacolele din jur și transmit informații despre acestea prin vibrații.
               </p>
 
             </div>
 
             <div className="hero-buttons">
               <Link to="/features" className="home-btn btn-primary">
-                Explore the Vest
+                Descoperă vesta
               </Link>
 
               <a href="#demo" className="home-btn btn-outline">
-                Watch Demo
+                Vezi demonstrația
               </a>
             </div>
           </div>
@@ -54,19 +55,20 @@ function Home() {
       <figure className="hero-visual">
 
         <div className="hero-image-placeholder">
-          <img
+          <LoadingImage
+            width={1024}
+            height={683}
             src={vestImage}
-            alt="Prototipul vestei asistive ASST Vest."
+            alt="Vestă neagră întinsă pe o masă albă."
           />
         </div>
 
         <figcaption className="hero-visual-description">
-          <span>DESCRIEREA IMAGINII</span>
+          <span>PROTOTIPUL ASST VEST</span>
 
           <p>
-            Fotografia prezintă prototipul ASST Vest,
-            cu senzorii și componentele electronice
-            vizibile pe suprafața vestei.
+            Senzorii sunt montați pe partea din față, iar placa
+            electronică și cablurile sunt vizibile în partea de jos.
           </p>
         </figcaption>
 
@@ -86,23 +88,23 @@ function Home() {
           <h2>Prezentarea prototipului</h2>
 
           <p className="section-description">
-            Descopera in doua minute cum functioneaza vesta noastra.
+            Descoperă în două minute cum funcționează vesta noastră.
           </p>
 
           <div className="video-placeholder">
             <video
               src={demoVideo}
-              title="ASST Vest Product Demonstration"
+              title="Demonstrație video a vestei ASST Vest"
               controls
               playsInline
               preload="metadata"
             >
-              Your browser does not support the video tag.
+              Browserul tău nu poate reda acest videoclip.
             </video>
           </div>
 
           <p className="video-caption">
-            Pentru mai multe detalii accesati paginile urmatoare.
+            Află mai multe în paginile următoare.
           </p>
         </div>
       </section>
@@ -115,7 +117,7 @@ function Home() {
               PRIN CE SE DISTINGE
             </span>
 
-            <h2>Functionalitatiile principale</h2>
+            <h2>Funcționalitățile principale</h2>
 
           </div>
 
@@ -125,10 +127,10 @@ function Home() {
                 ◎
               </div>
 
-              <h3>Detectarea Obstacolelor</h3>
+              <h3>Detectarea obstacolelor</h3>
 
               <p>
-                Senzorii integrati detecteaza atat obiectele din jurul utilizatorului cat si gropiile sau scarile.
+                Senzorii integrați detectează obiectele din jurul utilizatorului, precum și gropile sau scările.
               </p>
             </article>
 
@@ -137,10 +139,10 @@ function Home() {
                 ≋
               </div>
 
-              <h3>Feedback haptic</h3>
+              <h3>Semnale prin vibrații</h3>
 
               <p>
-                Motorasele care vibreaza transmit semnale delicate in parti diferite ale vestei, in functie de obstacolul detectat si tipul acestuia.
+                Motoarele produc vibrații în diferite zone ale vestei, în funcție de poziția și tipul obstacolului detectat.
               </p>
             </article>
 
@@ -149,17 +151,17 @@ function Home() {
                 ◈
               </div>
 
-              <h3>Design purtabil in functie de sezon</h3>
+              <h3>Vestă adaptabilă anotimpului</h3>
 
               <p>
-               Prototipul a fost conceput sub forma a doua straturi care permit imbracarea altui articol vestimentar intre.
+               Vesta are două straturi între care poți purta un alt articol de îmbrăcăminte.
               </p>
             </article>
           </div>
 
           <div className="features-action">
             <Link to="/features" className="home-btn btn-primary">
-              Discover All Features
+              Vezi toate funcționalitățile
             </Link>
           </div>
         </div>

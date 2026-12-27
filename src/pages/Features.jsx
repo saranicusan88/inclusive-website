@@ -1,29 +1,32 @@
 
 import { Link } from "react-router-dom";
+import motorsImage from "../assets/vesta_motoare.png";
+import LoadingImage from "./components/LoadingImage";
+import layersImage from "../assets/vesta_straturi.png";
 import "../styles/Features.css";
 
-// Pozitiile sunt din perspectiva persoanei care poarta vesta.
+// Pozițiile sunt din perspectiva persoanei care poartă vesta.
 const zoneMotoare = [
   {
     zona: "Umeri",
     dreapta: "M2",
     stanga: "M1",
     descriere:
-      "Doua motoare sunt pozitionate in partea superioara a vestei, cate unul pe fiecare umar.",
+      "Două motoare sunt poziționate în partea superioară a vestei, câte unul pe fiecare umăr.",
   },
   {
     zona: "Piept",
     dreapta: "M4",
     stanga: "M3",
     descriere:
-      "Doua motoare sunt amplasate in zona centrala a vestei, pe partea dreapta si pe partea stanga.",
+      "Două motoare sunt amplasate în zona centrală a vestei, pe partea dreaptă și pe partea stângă.",
   },
   {
-    zona: "Partea inferioara",
+    zona: "Partea inferioară",
     dreapta: "M6",
     stanga: "M5",
     descriere:
-      "Ultimele doua motoare sunt amplasate in partea inferioara a vestei.",
+      "Ultimele două motoare sunt amplasate în partea inferioară a vestei.",
   },
 ];
 
@@ -33,41 +36,41 @@ const scenarii = [
     numar: "01",
     titlu: "Detectarea unei trepte",
     descriere:
-      "O treapta reprezinta o schimbare a nivelului suprafetei pe care se deplaseaza utilizatorul.",
+      "O treaptă reprezintă o schimbare a nivelului suprafeței pe care se deplasează utilizatorul.",
     detectare:
-      "Sistemul experimental analizeaza informatiile senzorilor pentru a identifica posibile diferente de nivel.",
+      "Sistemul experimental analizează informațiile senzorilor pentru a identifica posibile diferențe de nivel.",
     avertizare:
-      "Daca situatia este recunoscuta, sistemul poate genera un avertisment haptic. Tiparul exact trebuie confirmat prin testare.",
+      "Dacă situația este recunoscută, sistemul poate genera un avertisment haptic. Tiparul exact trebuie confirmat prin testare.",
     reactie:
-      "Utilizatorul incetineste si verifica suprafata inainte de a continua.",
-    imagine: "Imagine cu o treapta",
+      "Utilizatorul încetinește și verifică suprafața înainte de a continua.",
+    imagine: "Imagine cu o treaptă",
   },
   {
     id: "groapa",
     numar: "02",
     titlu: "Detectarea unei gropi",
     descriere:
-      "O groapa sau o coborare neasteptata poate reprezenta un pericol pe traseul de deplasare.",
+      "O groapă sau o coborâre neașteptată poate reprezenta un pericol pe traseul de deplasare.",
     detectare:
-      "Algoritmul poate analiza modificarile masuratorilor pentru a identifica o posibila coborare.",
+      "Algoritmul poate analiza modificările măsurătorilor pentru a identifica o posibilă coborâre.",
     avertizare:
-      "Daca este identificata o situatie de risc, sistemul poate transmite un semnal tactil, in functie de implementarea validata.",
+      "Dacă este identificată o situație de risc, sistemul poate transmite un semnal tactil, în funcție de implementarea validată.",
     reactie:
-      "Utilizatorul se opreste si verifica zona din fata sa.",
-    imagine: "Imagine cu o groapa",
+      "Utilizatorul se oprește și verifică zona din fața sa.",
+    imagine: "Imagine cu o groapă",
   },
   {
     id: "obstacol-cap",
     numar: "03",
     titlu: "Obstacol la nivelul capului",
     descriere:
-      "Unele obstacole suspendate pot fi dificil de identificat cu mijloacele obisnuite de deplasare.",
+      "Unele obstacole suspendate pot fi dificil de identificat cu mijloacele obișnuite de deplasare.",
     detectare:
-      "Detectarea depinde de orientarea si de zona acoperita de senzorii montati pe vesta.",
+      "Detectarea depinde de orientarea și de zona acoperită de senzorii montați pe vestă.",
     avertizare:
-      "Daca senzorii detecteaza obstacolul si algoritmul il recunoaste, utilizatorul poate primi un avertisment haptic.",
+      "Dacă senzorii detectează obstacolul și algoritmul îl recunoaște, utilizatorul poate primi un avertisment haptic.",
     reactie:
-      "Utilizatorul verifica spatiul din fata si de deasupra traseului.",
+      "Utilizatorul verifică spațiul din fața și de deasupra traseului.",
     imagine: "Imagine cu un obstacol la nivelul capului",
   },
 ];
@@ -80,19 +83,19 @@ function Features() {
         {/* HERO */}
         <header className="features-hero">
           <span className="features-eyebrow">
-            DESCOPERA FUNCTIONALITATILE
+            DESCOPERĂ FUNCȚIONALITĂȚILE
           </span>
 
           <h1>
-            Intelege ASST Vest.
+            Cum funcționează ASST Vest?
             <span> Pas cu pas.</span>
           </h1>
 
           <p>
-            Afla cum sunt amplasate motoarele haptice,
-            cum functioneaza avertizarile prin vibratii
-            si cum poate reactiona prototipul in
-            diferite situatii.
+            Află cum sunt amplasate motoarele haptice,
+            cum funcționează avertizările prin vibrații
+            și cum poate reacționa prototipul în
+            diferite situații.
           </p>
         </header>
 
@@ -106,14 +109,14 @@ function Features() {
           className="features-step-nav"
           aria-label="Navigare prin manualul de utilizare"
         >
-          <a href="#pasul-1">01. Poziționarea motoarelor</a>
-          <a href="#pasul-2">02. Semnificația vibrațiilor</a>
-          <a href="#pasul-3">03. Interpretarea semnalelor</a>
+          <a href="#pasul-1">1. Poziționarea motoarelor</a>
+          <a href="#pasul-2">2. Semnificația vibrațiilor</a>
+          <a href="#pasul-3">3. Interpretarea semnalelor</a>
         </nav>
 
           <div className="features-guide-layout">
 
-            {/* COLOANA STANGA */}
+            {/* COLOANA Stânga */}
             <div className="features-guide-text">
 
               {/* PASUL 1 */}
@@ -122,7 +125,7 @@ function Features() {
                 className="features-guide-part"
               >
                 <span className="features-step-number">
-                  01 / POZITIONARE
+                  1. POZIȚIONARE
                 </span>
 
                 <h3>
@@ -130,10 +133,10 @@ function Features() {
                 </h3>
 
                 <p>
-                  ASST Vest include sase motoare haptice,
-                  distribuite in trei zone ale vestei.
-                  Pozitionarea lor permite transmiterea
-                  informatiilor prin vibratii.
+                  ASST Vest include șase motoare haptice,
+                  distribuite în trei zone ale vestei.
+                  Poziționarea lor permite transmiterea
+                  informațiilor prin vibrații.
                 </p>
 
                 <ol className="features-motors-list">
@@ -144,7 +147,7 @@ function Features() {
                       <p className="features-motor-labels">
                         Dreapta: {zona.dreapta}
                         <span aria-hidden="true"> | </span>
-                        Stanga: {zona.stanga}
+                        Stânga: {zona.stanga}
                       </p>
 
                       <p>{zona.descriere}</p>
@@ -160,33 +163,33 @@ function Features() {
                 className="features-guide-part"
               >
                 <span className="features-step-number">
-                  02 / FEEDBACK HAPTIC
+                  2. SEMNALE TACTILE
                 </span>
 
                 <h3>
-                  Ce inseamna vibratiile?
+                  Ce înseamnă vibrațiile?
                 </h3>
 
                 <p>
-                  Atunci cand senzorii identifica un
+                  Atunci când senzorii identifică un
                   obstacol conform regulilor sistemului,
-                  informatia poate fi transformata
-                  intr-un semnal de vibratie.
+                  informația poate fi transformată
+                  într-un semnal de vibrație.
                 </p>
 
                 <p>
-                  Motorul care vibreaza indica zona
-                  asociata senzorului care a generat
+                  Motorul care vibrează indică zona
+                  asociată senzorului care a generat
                   avertizarea. Astfel, utilizatorul
-                  poate primi informatii fara sa
-                  priveasca un ecran.
+                  poate primi informații fără să
+                  privească un ecran.
                 </p>
 
                 <p>
-                  Semnalele haptice trebuie invatate
-                  si interpretate corect. O vibratie
+                  Semnalele haptice trebuie învățate
+                  și interpretate corect. O vibrație
                   este un avertisment, nu o confirmare
-                  ca deplasarea este sigura.
+                  că deplasarea este sigură.
                 </p>
               </section>
 
@@ -197,7 +200,7 @@ function Features() {
                 className="features-guide-part"
               >
                 <span className="features-step-number">
-                  03 / INTERPRETAREA SEMNALELOR
+                  3. INTERPRETAREA SEMNALELOR
                 </span>
 
                 <h3>Cum interpretezi vibrațiile?</h3>
@@ -257,16 +260,15 @@ function Features() {
             <aside className="features-guide-aside">
               <figure className="features-vest-figure">
 
-                {/* SPATIU PENTRU FOTOGRAFIA VESTEI */}
-                <div
-                  className="features-vest-image"
-                  aria-hidden="true"
-                >
-                 <img src="\src\assets\vesta_motoare.png" alt="Imagine animata cu cele 6 motoare ale vestei" />
+                <div className="features-vest-image">
+                  <LoadingImage width={1122} height={1402} src={motorsImage} alt="Diagramă cu poziția senzorilor și a celor șase motoare haptice pe vestă." />
                 </div>
 
                 <figcaption>
-                  Imagine animata cu cele 6 motorase care vibreaza in interiorul vestei.
+                  Ilustrația arată un exemplu în care motorul M4 din partea dreaptă
+                  a pieptului pulsează la 20%, iar celelalte motoare sunt inactive.
+                  În modulul de diagnostic, H1 comandă M2 și M3, H2 comandă M1 și M2,
+                  H3 comandă M5 și M6, iar H4 comandă M4 și M5.
                 </figcaption>
               </figure>
             </aside>
@@ -274,54 +276,54 @@ function Features() {
           </div>
         </section>
 
-        {/* DESIGN PURTABIL */}
+        {/* STRUCTURA VESTEI */}
         <section
           className="features-wearable"
           aria-labelledby="features-wearable-title"
         >
           <div className="features-wearable-content">
             <span className="features-eyebrow">
-              DESIGN PURTABIL
+              STRUCTURA VESTEI
             </span>
 
             <h2 id="features-wearable-title">
-              Tehnologie integrata
-              <span> intr-o vesta.</span>
+              Tehnologie integrată
+              <span> într-o vestă.</span>
             </h2>
 
             <p>
               ASST Vest este un prototip purtabil
               conceput pentru a integra senzorii,
-              componentele electronice si sistemul
-              de feedback haptic intr-un singur
+              componentele electronice și sistemul
+              de avertizare prin vibrații într-un singur
               ansamblu.
             </p>
 
             <p>
-              Scopul designului este ca utilizatorul
-              sa primeasca informatii despre mediul
-              inconjurator fara sa fie nevoit
-              sa tina un dispozitiv in mana.
+              Vestă îi permite utilizatorului
+              să primească informații despre mediul
+              înconjurător fără să fie nevoit
+              să țină un dispozitiv în mână.
             </p>
 
             <ul className="features-wearable-list">
               <li>
-                Integrarea senzorilor in structura vestei.
+                Integrarea senzorilor în structura vestei.
               </li>
 
               <li>
                 Distribuirea motoarelor haptice
-                in sase puncte.
+                în șase puncte.
               </li>
 
               <li>
-                Integrarea unitatii de procesare
-                si a conexiunilor electronice.
+                Integrarea unității de procesare
+                și a conexiunilor electronice.
               </li>
 
               <li>
-                Posibilitatea imbunatatirii
-                confortului si a modului de fixare.
+                Posibilitatea îmbunătățirii
+                confortului și a modului de fixare.
               </li>
             </ul>
 
@@ -329,22 +331,20 @@ function Features() {
               to="/technology"
               className="features-button"
             >
-              Descopera tehnologia
+              Descoperă tehnologia
             </Link>
           </div>
 
-          {/* SPATIU PENTRU IMAGINEA STRATURILOR */}
+          {/* Spațiu PENTRU IMAGINEA STRATURILOR */}
           <figure className="features-layers-figure">
-            <div
-              className="features-layers-image"
-              aria-hidden="true"
-            >
-             <img src="\src\assets\vesta_straturi.png" alt="Imagine animata cu straturile si componentele integrate in vesta" />
+            <div className="features-layers-image">
+              <LoadingImage width={1435} height={1096} src={layersImage} alt="Vesta văzută din față și din spate, cu geaca ilustrată separat." />
             </div>
 
             <figcaption>
-              Reprezentarea structurii si a
-              componentelor integrate in ASST Vest.
+              Stratul frontal conține senzorii, iar stratul posterior conține
+              motoarele haptice. O curelușă reglabilă cu cataramă fixează
+              cele două straturi peste geacă.
             </figcaption>
           </figure>
         </section>
@@ -355,14 +355,14 @@ function Features() {
           aria-labelledby="features-final-title"
         >
           <h2 id="features-final-title">
-            Un prototip in dezvoltare.
+            Un prototip în dezvoltare.
           </h2>
 
           <p>
             ASST Vest este un proiect experimental.
-            Functionalitatile necesita testare
-            si imbunatatiri suplimentare.
-            Vesta nu inlocuieste bastonul alb
+            Funcționalitățile necesită testare
+            și îmbunătățiri suplimentare.
+            Vestă nu înlocuiește bastonul alb
             sau alte mijloace consacrate de mobilitate.
           </p>
         </section>

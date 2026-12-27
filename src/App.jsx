@@ -19,11 +19,11 @@ import "./styles/App.css";
 
 // Titles for each page
 const pageTitles = {
-  "/": "Home",
-  "/features": "Features",
-  "/technology": "Technical Background",
-  "/about": "About Us",
-  "/feedback": "Feedback"
+  "/": "Acasă",
+  "/features": "Funcționalități",
+  "/technology": "Detalii tehnice",
+  "/about": "Despre noi",
+  "/feedback": "Recenzii"
 };
 
 function App() {
@@ -38,40 +38,35 @@ function App() {
   const previousPath = useRef(location.pathname);
 
   const currentTitle =
-    pageTitles[location.pathname] || "Page";
+    pageTitles[location.pathname] || "Pagină";
 
-  // Run when the page changes
   useEffect(() => {
-
-    // Update browser tab title
     document.title = `${currentTitle} | ASST Vest`;
 
-    // Check whether navigation occurred
-    if (previousPath.current !== location.pathname) {
+    if (previousPath.current === location.pathname) return;
+    previousPath.current = location.pathname;
 
-      const heading = mainRef.current?.querySelector("h1");
+    const main = mainRef.current;
+    const heading = main?.querySelector("h1");
+    heading?.setAttribute("tabindex", "-1");
 
-      if (heading) {
-        // Allow programmatic focus on the heading
-        heading.setAttribute("tabindex", "-1");
-        heading.focus();
-      } else {
-        // Fallback when no h1 exists
-        mainRef.current?.focus();
-      }
+    window.scrollTo({ top: 0, left: 0, behavior: "instant" });
+    const focusTarget = heading ?? main;
+    focusTarget?.focus({ preventScroll: true });
+    focusTarget?.scrollIntoView({ block: "nearest", behavior: "instant" });
 
-      previousPath.current = location.pathname;
-    }
+    if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
 
+    const transition = main?.animate?.(
+      [{ opacity: 0.9 }, { opacity: 1 }],
+      { duration: 140, easing: "ease-out" }
+    );
+
+    return () => transition?.cancel();
   }, [location.pathname, currentTitle]);
 
   return (
     <>
-      {/* Accessible skip link */}
-      <a href="#main-content" className="skip-link">
-        Sari la conținutul principal
-      </a>
-
       <Navbar />
 
       <main

@@ -50,11 +50,11 @@ function Navbar() {
   return (
 
     <header className="site-header">
-      <a href="#main-content" className="skip-link">
-        Skip to main content
-      </a>
+      <nav ref={navRef} className={`navbar${isScrolled ? " navbar-scrolled" : ""}`} aria-label="Navigare principală">
+        <a href="#main-content" className="skip-link">
+          Sari la conținutul principal
+        </a>
 
-      <nav ref={navRef} className={`navbar${isScrolled ? " navbar-scrolled" : ""}`} aria-label="Main navigation">
         <NavLink to="/" className="navbar-logo" onClick={() => setIsOpen(false)}>
           ASST<span>Vest</span>
         </NavLink>
@@ -63,7 +63,7 @@ function Navbar() {
           ref={toggleRef}
           type="button"
           className="navbar-toggle"
-          aria-label={isOpen ? "Close menu" : "Open menu"}
+          aria-label={isOpen ? "Închide meniul" : "Deschide meniul"}
           aria-expanded={isOpen}
           aria-controls="navbar-links"
           onClick={() => setIsOpen(open => !open)}
@@ -74,11 +74,11 @@ function Navbar() {
         </button>
 
         <div id="navbar-links" className="navbar-links" onClick={() => setIsOpen(false)}>
-          <NavLink to="/" end>Home</NavLink>
-          <NavLink to="/features">Features</NavLink>
-          <NavLink to="/technology">Technical Background</NavLink>
-          <NavLink to="/about">About Us</NavLink>
-          <NavLink to="/feedback">Feedback</NavLink>
+          <NavLink to="/" end>Acasă</NavLink>
+          <NavLink to="/features">Funcționalități</NavLink>
+          <NavLink to="/technology">Detalii tehnice</NavLink>
+          <NavLink to="/about">Despre noi</NavLink>
+          <NavLink to="/feedback">Recenzii</NavLink>
         </div>
       </nav>
     </header>

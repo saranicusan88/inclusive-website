@@ -205,11 +205,9 @@
 
 .about-member:nth-child(odd) {
   --about-bg: #fff;
-  --about-panel: #fff;
   --about-text: #10151b;
   --about-secondary: #394553;
   --about-muted: #526170;
-  --about-yellow: #805e00;
   --about-purple: #7042a6;
   --about-border: #aab4bf;
 }
@@ -278,6 +276,24 @@
   font-size: 13px;
   font-weight: 700;
   letter-spacing: 1.5px;
+}
+
+.about-member:nth-child(odd) .about-member-number {
+  width: fit-content;
+  padding: 6px 10px;
+  background: var(--about-panel);
+}
+
+.about-member:nth-child(odd) .about-member-contact a {
+  color: var(--about-yellow);
+}
+
+.about-member:nth-child(odd) .about-member-contact a:hover {
+  text-decoration: underline;
+}
+
+.about-member:nth-child(odd) .about-member-contact a:focus-visible {
+  outline-color: #10151b;
 }
 
 .about-member-info h3 {

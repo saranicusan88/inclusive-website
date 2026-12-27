@@ -1,6 +1,7 @@
 
 import "../styles/Technology.css";
 import schemaCircuit from "../assets/schema-circuit.png";
+import LoadingImage from "./components/LoadingImage";
 import hcSro4Image from "../assets/hc.jpg";
 import vl53l5cxImage from "../assets/vl.jpg";
 import imuImage from "../assets/imu.jpg";
@@ -8,29 +9,29 @@ import raspberryPiImage from "../assets/raspberry.jpg";
 import driverImage from "../assets/driver.jpg";
 import motorImage from "../assets/motor.jpg";
 
-// Completeaza acest link cand publici codul.
+// Completeaza acest link când publici codul.
 const GITHUB_URL = "https://github.com/saranicusan88/Smart-Assistive-Vest.git";
 
 const componente = [
   {
     id: "ultrasonici",
-    numar: "01",
-    categorie: "CAPTAREA DISTANTELOR",
+    numar: 1,
+    categorie: "MĂSURAREA DISTANȚELOR",
     titlu: "Senzorii ultrasonici HC-SR04",
     descriere:
-      "Patru senzori ultrasonici masoara distantele " +
-      "fata de obiectele aflate in zonele monitorizate.",
+      "Patru senzori ultrasonici măsoară distanțele " +
+      "față de obiectele aflate în zonele monitorizate.",
     functionare:
-      "Fiecare senzor emite un impuls ultrasonic si " +
-      "masoara timpul necesar intoarcerii ecoului. " +
-      "Pe baza acestuia se calculeaza distanta.",
+      "Fiecare senzor emite un impuls ultrasonic și " +
+      "măsoară timpul necesar întoarcerii ecoului. " +
+      "Pe baza acestuia se calculează distanță.",
     rezultat:
-      "Raspberry Pi primeste cate o masuratoare " +
-      "de distanta de la fiecare senzor.",
+      "Raspberry Pi primește câte o măsurătoare " +
+      "de distanță de la fiecare senzor.",
     nume: "HC-SR04",
     imagine: hcSro4Image,
     specificatii: [
-      ["Numar", "4 senzori"],
+      ["Număr", "4 senzori"],
       ["Tehnologie", "Ultrasunete"],
       ["Alimentare", "5 V"],
       ["Semnale", "TRIG / ECHO"],
@@ -38,128 +39,128 @@ const componente = [
   },
   {
     id: "tof",
-    numar: "02",
-    categorie: "DETECTARE SPATIALA",
+    numar: 2,
+    categorie: "DETECTARE SPAȚIALĂ",
     titlu: "Senzorul VL53L5CX",
     descriere:
-      "Acest senzor Time-of-Flight poate masura " +
-      "distantele in mai multe zone simultan.",
+      "Acest senzor măsoară timpul de propagare a luminii pentru a determina " +
+      "distanțele în mai multe zone simultan.",
     functionare:
-      "In modul 8×8, senzorul furnizeaza o matrice " +
-      "de 64 de zone. Informatiile pot fi analizate " +
-      "pentru identificarea unor posibile schimbari " +
+      "În modul 8×8, senzorul furnizează o matrice " +
+      "de 64 de zone. Informațiile pot fi analizate " +
+      "pentru identificarea unor posibile schimbări " +
       "de nivel sau a unor obstacole.",
     rezultat:
-      "Datele sunt transmise catre Raspberry Pi " +
-      "prin interfata I2C si necesita procesare " +
-      "si calibrare pentru interpretare.",
+      "Datele sunt transmise către Raspberry Pi " +
+      "prin interfața I2C și necesită procesare " +
+      "și calibrare pentru interpretare.",
     nume: "VL53L5CX",
     imagine: vl53l5cxImage,
     specificatii: [
-      ["Tehnologie", "Time-of-Flight"],
-      ["Rezolutie", "8 × 8 zone"],
-      ["Interfata", "I2C"],
-      ["Adresa I2C", "0x29"],
+      ["Tehnologie", "Timpul de propagare a luminii"],
+      ["Rezoluție", "8 × 8 zone"],
+      ["Interfață", "I2C"],
+      ["Adresă I2C", "0x29"],
     ],
   },
   {
     id: "imu",
-    numar: "03",
-    categorie: "ORIENTARE SI MISCARE",
+    numar: 3,
+    categorie: "ORIENTARE ȘI MIȘCARE",
     titlu: "Modulul IMU GY-9255",
     descriere:
-      "Modulul IMU furnizeaza informatii " +
-      "despre miscarea si orientarea sistemului.",
+      "Modulul IMU furnizează informații " +
+      "despre mișcarea și orientarea sistemului.",
     functionare:
-      "Senzorii inertiali pot masura acceleratia " +
-      "si viteza unghiulara. Aceste date pot contribui " +
-      "la interpretarea miscarii vestei.",
+      "Senzorii inerțiali pot măsura accelerația " +
+      "și viteza unghiulară. Aceste date pot contribui " +
+      "la interpretarea mișcării vestei.",
     rezultat:
-      "Raspberry Pi poate utiliza aceste masuratori " +
-      "ca informatii suplimentare. Rolul exact " +
-      "depinde de implementarea software.",
+      "Raspberry Pi poate utiliza aceste măsurători " +
+      "ca informații suplimentare. Rolul exact " +
+      "depinde de implementarea programului.",
     nume: "GY-9255",
     imagine: imuImage,
     specificatii: [
       ["Tip", "Modul IMU"],
-      ["Masuratori", "Acceleratie / rotatie"],
-      ["Interfata", "I2C"],
-      ["Adresa uzuala", "0x68"],
+      ["Măsurători", "Accelerație / rotație"],
+      ["Interfață", "I2C"],
+      ["Adresă uzuală", "0x68"],
     ],
   },
   {
     id: "raspberry",
-    numar: "04",
+    numar: 4,
     categorie: "PROCESAREA DATELOR",
     titlu: "Raspberry Pi 4",
     descriere:
-      "Raspberry Pi 4 reprezinta unitatea " +
-      "centrala de procesare a prototipului.",
+      "Raspberry Pi 4 reprezintă unitatea " +
+      "centrală de procesare a prototipului.",
     functionare:
-      "Primeste datele senzorilor si executa " +
-      "algoritmii implementati in Python. " +
-      "Pe baza masuratorilor, sistemul decide " +
-      "daca trebuie generata o avertizare.",
+      "Primește datele senzorilor și execută " +
+      "algoritmii implementați în Python. " +
+      "Pe baza măsurătorilor, sistemul decide " +
+      "dacă trebuie generată o avertizare.",
     rezultat:
-      "Trimite comenzile de control catre " +
+      "Trimite comenzile de control către " +
       "driverele motoarelor haptice.",
     nume: "Raspberry Pi 4",
     imagine: raspberryPiImage,
     specificatii: [
-      ["Rol", "Procesare centrala"],
+      ["Rol", "Procesare centrală"],
       ["Sistem", "Linux"],
       ["Limbaj utilizat", "Python"],
-      ["Interfete", "GPIO / I2C"],
+      ["Interfețe", "GPIO / I2C"],
     ],
   },
   {
     id: "drivere",
-    numar: "05",
+    numar: 5,
     categorie: "CONTROLUL MOTOARELOR",
     titlu: "Driverele DRV8833",
     descriere:
       "Driverele primesc comenzile de la Raspberry Pi " +
-      "si controleaza alimentarea motoarelor.",
+      "și controlează alimentarea motoarelor.",
     functionare:
-      "Un DRV8833 are doua punti H si poate comanda " +
-      "doua motoare DC. Pentru sase motoare sunt " +
-      "prevazute trei module.",
+      "Un DRV8833 are două punți H și poate comanda " +
+      "două motoare de curent continuu. Pentru șase motoare sunt " +
+      "prevăzute trei module.",
     rezultat:
       "Semnalele de control sunt transformate " +
-      "in comenzi electrice pentru motoarele haptice.",
+      "în comenzi electrice pentru motoarele haptice.",
     nume: "DRV8833",
     imagine: driverImage,
     specificatii: [
-      ["Tip", "Driver dual H-bridge"],
-      ["Numar prevazut", "3 module"],
+      ["Tip", "Circuit de comandă cu două punți H"],
+      ["Număr prevăzut", "3 module"],
       ["Motoare / modul", "2"],
       ["Alimentare cip", "2,7–10,8 V"],
     ],
   },
   {
     id: "motoare",
-    numar: "06",
-    categorie: "FEEDBACK HAPTIC",
-    titlu: "Cele sase motoare haptice",
+    numar: 6,
+    categorie: "SEMNALE TACTILE",
+    titlu: "Cele șase motoare haptice",
     descriere:
-      "Motoarele de vibratie reprezinta " +
-      "legatura directa dintre sistemul electronic " +
-      "si utilizator.",
+      "Motoarele de vibrație reprezintă " +
+      "legătura directă dintre sistemul electronic " +
+      "și utilizator.",
     functionare:
-      "Cand este generata o avertizare, " +
-      "motoarele corespunzatoare pot produce vibratii. " +
-      "Pozitia si tiparul semnalului ajuta " +
-      "la interpretarea avertizarii.",
+      "Când este generată o avertizare, " +
+      "motoarele corespunzătoare pot produce vibrații. " +
+      "Poziția și tiparul semnalului ajută " +
+      "la interpretarea avertizării.",
     rezultat:
-      "Utilizatorul percepe informatia prin atingere, " +
-      "fara sa fie necesar un ecran.",
+      "Utilizatorul percepe informația prin atingere, " +
+      "fără să fie necesar un ecran.",
     nume: "Motoare haptice",
     imagine: motorImage,
     specificatii: [
-      ["Numar", "6"],
-      ["Tip", "Motoare de vibratie"],
+      ["Număr", "6"],
+      ["Tip", "Motoare de vibrație"],
       ["Control", "Prin drivere"],
-      ["Rol", "Feedback tactil"],
+      ["Rol", "Semnal tactil"],
     ],
   },
 ];
@@ -193,19 +194,19 @@ const drivere = [
     nume: "DRV8833 - 1",
     a: "GPIO12 / pin 32",
     b: "GPIO13 / pin 33",
-    motoare: "M1 si M2",
+    motoare: "M1 și M2",
   },
   {
     nume: "DRV8833 - 2",
     a: "GPIO18 / pin 12",
     b: "GPIO19 / pin 35",
-    motoare: "M3 si M4",
+    motoare: "M3 și M4",
   },
   {
     nume: "DRV8833 - 3",
     a: "GPIO20 / pin 38",
     b: "GPIO21 / pin 40",
-    motoare: "M5 si M6",
+    motoare: "M5 și M6",
   },
 ];
 
@@ -217,7 +218,7 @@ function Technology() {
         {/* INTRODUCERE */}
         <header className="technology-hero">
           <span className="technology-eyebrow">
-            TECHNICAL BACKGROUND
+            DETALII TEHNICE
           </span>
 
           <h1>
@@ -226,10 +227,10 @@ function Technology() {
           </h1>
 
           <p>
-            Descopera arhitectura electronica,
-            componentele hardware si modul in care
-            informatiile colectate de senzori
-            sunt transformate in feedback haptic.
+            Descoperă arhitectura electronică,
+            componentele fizice și modul în care
+            informațiile colectate de senzori
+            sunt transformate în semnale tactile.
           </p>
         </header>
 
@@ -240,16 +241,16 @@ function Technology() {
         >
           <div className="technology-heading">
             <span className="technology-eyebrow">
-              01 / ARHITECTURA HARDWARE
+              1. ARHITECTURA ELECTRONICĂ
             </span>
 
             <h2 id="circuit-title">
-              Schema electronica
+              Schema electronică
             </h2>
 
             <p>
-              Schema prezinta conexiunile dintre
-              Raspberry Pi, senzori si motoarele
+              Schema prezintă conexiunile dintre
+              Raspberry Pi, senzori și motoarele
               haptice ale prototipului.
             </p>
           </div>
@@ -262,23 +263,23 @@ function Technology() {
               href={schemaCircuit}
               target="_blank"
               rel="noopener noreferrer"
-              aria-label="Deschide imaginea schemei electronice la dimensiune completă"
+              aria-label="Deschide schema electronică la dimensiune completă într-o filă nouă"
             >
-              <img
+              <LoadingImage
+                width={5785}
+                height={2967}
                 src={schemaCircuit}
-                alt="Schema electronică a prototipului ASST Vest, cu Raspberry Pi 4, senzori și driverele motoarelor haptice."
+                alt=""
                 loading="lazy"
                 decoding="async"
               />
             </a>
 
+            <figcaption className="technology-caption">
+              Pentru configurația propusă, consultă tabelele de alimentare și de
+              semnale din secțiunea „Vezi pinii și conexiunile componentelor”.
+            </figcaption>
           </figure>
-
-
-          <p className="technology-caption">
-            Schema poate fi explorata interactiv
-            sau deschisa separat in Cirkit Designer.
-          </p>
 
           <a
             href="https://app.cirkitdesigner.com/project/6d179b0b-0f0c-4ede-8f1a-53333d54a82f"
@@ -286,13 +287,13 @@ function Technology() {
             rel="noopener noreferrer"
             className="technology-text-link"
           >
-            Deschide schema in Cirkit Designer
+            Deschide schema în Cirkit Designer
           </a>
 
           {/* CONEXIUNI EXTENSIBILE */}
           <details className="technology-connections">
             <summary>
-              Vezi pinii si conexiunile componentelor
+              Vezi pinii și conexiunile componentelor
             </summary>
 
             <div className="technology-connections-content">
@@ -329,18 +330,18 @@ function Technology() {
               </div>
 
               <p className="technology-connection-note">
-                Fiecare iesire ECHO necesita
+                Fiecare ieșire ECHO necesită
                 adaptare de nivel de la 5 V la 3,3 V,
                 de exemplu printr-un divizor
                 rezistiv adecvat.
               </p>
 
-              <h3>2. VL53L5CX si GY-9255</h3>
+              <h3>2. VL53L5CX și GY-9255</h3>
 
               <div
                 className="technology-table-wrap"
                 role="region"
-                aria-label="Conexiuni magistrala I2C"
+                aria-label="Conexiuni pe magistrala I2C"
                 tabIndex={0}
               >
                 <table>
@@ -356,12 +357,12 @@ function Technology() {
                     <tr>
                       <td>SDA</td>
                       <td>GPIO2 / pin 3</td>
-                      <td>VL53L5CX si IMU</td>
+                      <td>VL53L5CX și IMU</td>
                     </tr>
                     <tr>
                       <td>SCL</td>
                       <td>GPIO3 / pin 5</td>
-                      <td>VL53L5CX si IMU</td>
+                      <td>VL53L5CX și IMU</td>
                     </tr>
                     <tr>
                       <td>GND</td>
@@ -371,7 +372,7 @@ function Technology() {
                     <tr>
                       <td>VCC / VIN</td>
                       <td>Conform modulului</td>
-                      <td>Verifica alimentarea</td>
+                      <td>Verifică alimentarea</td>
                     </tr>
                   </tbody>
                 </table>
@@ -379,9 +380,9 @@ function Technology() {
 
               <p className="technology-connection-note">
                 Adrese I2C uzuale: 0x29 pentru VL53L5CX
-                si 0x68 pentru IMU. Alimentarea depinde
-                de placa breakout folosita; nu toate
-                modulele accepta aceeasi tensiune.
+                și 0x68 pentru IMU. Alimentarea depinde
+                de placa de adaptare folosită. Nu toate
+                modulele acceptă aceeași tensiune.
               </p>
 
               <h3>3. Driverele DRV8833</h3>
@@ -416,17 +417,17 @@ function Technology() {
               </div>
 
               <p className="technology-connection-note">
-                Propunerea presupune AIN2 si BIN2
+                Propunerea presupune AIN2 și BIN2
                 conectate la GND pentru control
-                intr-un singur sens, fiecare motor
-                fiind conectat intre cele doua iesiri
-                ale canalului sau.
+                într-un singur sens, fiecare motor
+                fiind conectat între cele două ieșiri
+                ale canalului său.
               </p>
 
               <p className="technology-connection-note">
                 Fiecare driver are nevoie de alimentare
-                VM corespunzatoare motoarelor, GND comun
-                si configurarea corecta a semnalului
+                VM corespunzătoare motoarelor, GND comun
+                și configurarea corectă a semnalului
                 nSLEEP. Nu alimenta motoarele direct
                 din GPIO.
               </p>
@@ -445,11 +446,11 @@ function Technology() {
         >
           <div className="technology-heading">
             <span className="technology-eyebrow">
-              03 / COMPONENTELE SISTEMULUI
+              2. COMPONENTELE SISTEMULUI
             </span>
 
             <h2 id="components-title">
-              Cum functioneaza fiecare componenta?
+              Cum funcționează fiecare componentă?
             </h2>
           </div>
 
@@ -459,10 +460,10 @@ function Technology() {
               key={componenta.id}
               aria-labelledby={`component-${componenta.id}`}
             >
-              {/* TEXT - STANGA */}
+              {/* TEXT - Stânga */}
               <div className="technology-component-text">
                 <span className="technology-component-number">
-                  {componenta.numar} / {componenta.categorie}
+                  {componenta.numar}. {componenta.categorie}
                 </span>
 
                 <h3 id={`component-${componenta.id}`}>
@@ -471,25 +472,25 @@ function Technology() {
 
                 <p>{componenta.descriere}</p>
 
-                <h4>Cum functioneaza?</h4>
+                <h4>Cum funcționează?</h4>
                 <p>{componenta.functionare}</p>
 
-                <h4>Ce informatie transmite?</h4>
+                <h4>Ce informație transmite?</h4>
                 <p>{componenta.rezultat}</p>
               </div>
 
               {/* IMAGINE + SPECIFICATII - DREAPTA */}
               <div className="technology-component-aside">
-                <figure className="technology-component-figure">
+                <figure className="technology-component-figure" aria-hidden="true">
                   {componenta.imagine ? (
-                    <img
+                    <LoadingImage
+                      style={{ aspectRatio: "1 / 1" }}
                       src={componenta.imagine}
-                      alt={`Componenta ${componenta.nume}`}
+                      alt=""
                     />
                   ) : (
                     <div
                       className="technology-image-placeholder"
-                      aria-hidden="true"
                     >
                       <span>
                         Imagine: {componenta.nume}
@@ -523,17 +524,17 @@ function Technology() {
           aria-labelledby="github-title"
         >
           <span className="technology-eyebrow">
-            04 / CODUL SURSA
+            3. CODUL SURSĂ
           </span>
 
           <h2 id="github-title">
-            Exploreaza implementarea software.
+            Explorează implementarea programului.
           </h2>
 
           <p>
-            Codul sursa contine logica de citire
+            Codul sursă conține logica de citire
             a senzorilor, procesarea datelor
-            si controlul feedback-ului haptic.
+            și controlul vibrațiilor.
           </p>
 
           {GITHUB_URL ? (
@@ -547,8 +548,8 @@ function Technology() {
             </a>
           ) : (
             <p className="technology-github-note">
-              Linkul catre repository va fi adaugat
-              dupa publicarea codului.
+              Legătura către codul sursă va fi adăugată
+              după publicarea codului.
             </p>
           )}
         </section>

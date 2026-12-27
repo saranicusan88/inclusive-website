@@ -101,6 +101,12 @@
   line-height: 1.5;
 }
 
+.feedback-field input::placeholder,
+.feedback-field textarea::placeholder {
+  color: #526170;
+  opacity: 1;
+}
+
 .feedback-field textarea {
   resize: vertical;
   min-height: 170px;

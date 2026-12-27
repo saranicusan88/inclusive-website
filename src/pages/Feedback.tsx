@@ -30,7 +30,7 @@ function Feedback() {
       });
 
       if (!response.ok) {
-        throw new Error("Submission failed");
+        throw new Error("Trimiterea mesajului a eșuat");
       }
 
       form.reset();
@@ -46,10 +46,10 @@ function Feedback() {
 
         <div className="feedback-intro">
           <span className="feedback-eyebrow">
-            YOUR VOICE MATTERS
+            PĂREREA TA CONTEAZĂ
           </span>
 
-          <h1>Help us improve ASST Vest.</h1>
+          <h1>Ajută-ne să îmbunătățim ASST Vest.</h1>
 
           <p>
             ASST Vest este un prototip în dezvoltare.
@@ -64,7 +64,7 @@ function Feedback() {
           aria-labelledby="feedback-form-title"
         >
           <h2 id="feedback-form-title">
-            Trimite-ne feedback-ul tău
+            Spune-ne ce crezi
           </h2>
 
           <p className="feedback-hint">
@@ -87,7 +87,7 @@ function Feedback() {
 
           <div className="feedback-field">
             <label htmlFor="feedback-email">
-              Email (opțional)
+              E-mail (opțional)
             </label>
 
             <input
@@ -106,7 +106,7 @@ function Feedback() {
 
           <div className="feedback-field">
             <label htmlFor="feedback-type">
-              Categoria feedback-ului *
+              Categoria mesajului *
             </label>
 
             <select
@@ -164,12 +164,12 @@ function Feedback() {
 
             <p>
               Folosim categoria și mesajul trimis pentru
-              a analiza feedback-ul și pentru a îmbunătăți
+              a analiza sugestiile și pentru a îmbunătăți
               prototipul ASST Vest.
             </p>
 
             <p>
-              Numele și adresa de email sunt opționale.
+              Numele și adresa de e-mail sunt opționale.
               Dacă le completezi, le putem folosi pentru
               a-ți răspunde. Mesajele sunt procesate
               prin serviciul Formspree.
@@ -184,7 +184,7 @@ function Feedback() {
 
                 <p>
                   <strong>Responsabil pentru date:</strong>{" "}
-                  Nicusan Sara
+                  Nicușan Sara
                 </p>
 
                 <p>
@@ -194,8 +194,8 @@ function Feedback() {
 
                 <p>
                   <strong>Date colectate:</strong>{" "}
-                  categoria feedback-ului, mesajul și,
-                  opțional, numele și adresa de email.
+                  categoria mesajului, mesajul și,
+                  opțional, numele și adresa de e-mail.
                 </p>
 
                 <p>
@@ -216,7 +216,7 @@ function Feedback() {
 
                 <p>
                   <strong>Drepturile tale:</strong>{" "}
-                  În condițiile GDPR, poți solicita
+                  În condițiile Regulamentului general privind protecția datelor (RGPD), poți solicita
                   accesul la date, rectificarea,
                   ștergerea sau restricționarea
                   prelucrării și poți exercita
@@ -249,12 +249,12 @@ function Feedback() {
           >
             {status === "sending"
               ? "Se trimite..."
-              : "Trimite feedback"}
+              : "Trimite mesajul"}
           </button>
 
           {status === "success" && (
             <p className="feedback-status success" role="status">
-              Feedback-ul a fost trimis cu succes!
+              Mesajul a fost trimis cu succes!
               Îți mulțumim pentru contribuție.
             </p>
           )}

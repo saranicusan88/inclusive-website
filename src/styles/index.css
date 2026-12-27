@@ -74,6 +74,29 @@ video {
   max-width: 100%;
 }
 
+img[data-loading="true"] {
+  color: transparent;
+  background: linear-gradient(105deg, #202934 30%, #414759 48%, #202934 66%)
+    100% 0 / 300% 100%;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  img[data-loading="true"] {
+    animation: image-shimmer 1.5s ease-in-out 3;
+  }
+}
+
+@keyframes image-shimmer {
+  to { background-position: 0 0; }
+}
+
+.image-error {
+  display: block;
+  padding: 20px;
+  color: #fff;
+  background: #10151b;
+}
+
 a:focus-visible,
 button:focus-visible {
   outline: 3px solid #f2c626;

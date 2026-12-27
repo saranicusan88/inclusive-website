@@ -13,17 +13,17 @@ function Footer() {
             <p>Tehnologie asistivă concepută pentru independență și siguranță.</p>
           </div>
 
-          <nav className="footer-links" aria-label="Footer navigation">
-            <NavLink to="/">Home</NavLink>
-            <NavLink to="/features">Features</NavLink>
-            <NavLink to="/technology">Technical Background</NavLink>
-            <NavLink to="/about">About Us</NavLink>
-            <NavLink to="/feedback">Feedback</NavLink>
+          <nav className="footer-links" aria-label="Navigare în subsol">
+            <NavLink to="/">Acasă</NavLink>
+            <NavLink to="/features">Funcționalități</NavLink>
+            <NavLink to="/technology">Detalii tehnice</NavLink>
+            <NavLink to="/about">Despre noi</NavLink>
+            <NavLink to="/feedback">Păreri</NavLink>
           </nav>
         </div>
 
         <div className="footer-bottom">
-          <p>ASST Vest - Assistive Technology Project</p>
+          <p>ASST Vest - Proiect de tehnologie asistivă</p>
         </div>
       </div>
     </footer>

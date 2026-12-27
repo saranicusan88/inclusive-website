@@ -1,8 +1,4 @@
 
-/* =========================================
-   ASST VEST - HOMEPAGE
-   ========================================= */
-
 :root {
   --home-bg: #10151b;
   --home-panel: #10151b;
@@ -14,8 +10,6 @@
   --home-white: #ffffff;
   --home-muted: #cbd5df;
 }
-
-/* GENERAL */
 
 .home-hero,
 .home-demo,
@@ -29,15 +23,13 @@
   margin: 0 auto;
 }
 
-/* =========================================
-   HERO SECTION
-   ========================================= */
+/* hero */
 
 .home-hero {
   background: var(--home-bg);
   color: var(--home-white);
 
-  /* Keep the hero content just below the fixed navbar. */
+  
   padding: 95px 0 100px;
 }
 
@@ -227,7 +219,7 @@
   padding: 24px 28px;
 
   background: var(--home-panel);
-  border: 1px solid rgba(190,158,240,0.42);
+  border: 1px solid var(--home-yellow);
 
   text-align: left;
 }
@@ -236,7 +228,7 @@
   display: block;
   margin-bottom: 14px;
 
-  color: var(--home-purple);
+  color: #fff;
   font-size: 13px;
   font-weight: 700;
   letter-spacing: 1px;
@@ -245,7 +237,7 @@
 .hero-visual-description p {
   margin: 0;
 
-  color: var(--home-muted);
+  color: #fff;
   font-size: 17px;
   line-height: 1.7;
 }
@@ -332,6 +324,7 @@
 }
 
 .features-heading h2 {
+  overflow-wrap: anywhere; /* rupe cuvintele ca sa se poata vedea la zoom*/
   margin: 0 0 20px;
 
   color: #ffffff;
@@ -397,6 +390,22 @@
   display: flex;
   justify-content: center;
   margin-top: 70px;
+}
+
+@media (min-width: 1101px) {
+  .hero-visual {
+    max-width: 480px;
+    justify-self: center;
+    gap: 14px;
+  }
+
+  .hero-visual-description {
+    padding: 16px 22px;
+  }
+
+  .hero-visual-description span {
+    margin-bottom: 8px;
+  }
 }
 
 /* =========================================

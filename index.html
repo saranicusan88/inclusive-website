@@ -1,13 +1,52 @@
 <!doctype html>
-<html lang="en">
+<html lang="ro">
   <head>
     <meta charset="UTF-8" />
     <link rel="icon" type="image/jpeg" href="/src/assets/icon.jpg" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>assistive-vest</title>
+    <title>ASST Vest</title>
+    <style>
+      .boot-screen {
+        position: fixed;
+        inset: 0;
+        display: grid;
+        place-content: center;
+        justify-items: center;
+        gap: 20px;
+        background: #10151b;
+        color: #fff;
+        font: 16px Montserrat, Arial, sans-serif;
+      }
+      .boot-screen strong {
+        font-size: clamp(40px, 8vw, 64px);
+        letter-spacing: -0.05em;
+      }
+      .boot-screen span { color: #f2c626; }
+      .boot-screen small { color: #cbd5df; font-size: 15px; }
+      .boot-spinner {
+        box-sizing: border-box;
+        width: 40px;
+        height: 40px;
+        border: 4px solid #343847;
+        border-top-color: #f2c626;
+        border-left-color: #be9ef0;
+        border-radius: 50%;
+      }
+      @media (prefers-reduced-motion: no-preference) {
+        .boot-spinner { animation: boot-spin 0.9s linear infinite; }
+      }
+      @keyframes boot-spin { to { transform: rotate(1turn); } }
+    </style>
   </head>
   <body>
-    <div id="root"></div>
+    <div id="root">
+      <div class="boot-screen" role="status">
+        <strong>ASST<span>Vest</span></strong>
+        <div class="boot-spinner" aria-hidden="true"></div>
+        <small>Se încarcă pagina…</small>
+        <noscript>Activează JavaScript pentru a accesa site-ul.</noscript>
+      </div>
+    </div>
     <script type="module" src="/src/main.jsx"></script>
   </body>
 </html>

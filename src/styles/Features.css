@@ -118,7 +118,6 @@
   --text: #10151b;
   --text-secondary: #394553;
   --text-muted: #526170;
-  --yellow: #805e00;
   --green: #7042a6;
   --border: #d7dde3;
   color: var(--text);
@@ -208,16 +207,15 @@
 }
 
 .features-motor-labels {
-  margin: 0 0 12px !important;
-
-  color: var(--yellow) !important;
+  margin: 0 0 12px;
+  color: var(--green);
   font-size: 14px;
   font-weight: 700;
 }
 
 .features-motor-labels span {
   padding: 0 10px;
-  color: var(--text-muted);
+  color: inherit;
 }
 
 .features-motors-list li > p:last-child {
@@ -425,6 +423,12 @@
   background: #10151b;
   border: 1px solid var(--border);
   border-radius: 0;
+}
+
+.features-vest-image img,
+.features-layers-image img {
+  width: 100%;
+  height: auto;
 }
 
 .features-vest-image span {
