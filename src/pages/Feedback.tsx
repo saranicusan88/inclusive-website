@@ -2,12 +2,14 @@
 import { useState } from "react";
 import "../styles/Feedback.css";
 
-//link formspree
+// Formspree
 const FORM_ENDPOINT = "https://formspree.io/f/xwlbwqgq";
 
 function Feedback() {
+  // Status trimitere
   const [status, setStatus] = useState("idle");
 
+  // Trimitere formular
   async function handleSubmit(event) {
     event.preventDefault();
 
@@ -44,6 +46,7 @@ function Feedback() {
     <section className="feedback-page">
       <div className="feedback-container">
 
+        {/* Introducere */}
         <div className="feedback-intro">
           <span className="feedback-eyebrow">
             PĂREREA TA CONTEAZĂ
@@ -58,6 +61,7 @@ function Feedback() {
           </p>
         </div>
 
+        {/* Formular */}
         <form
           className="feedback-form"
           onSubmit={handleSubmit}
@@ -71,6 +75,7 @@ function Feedback() {
             Câmpurile marcate cu * sunt obligatorii.
           </p>
 
+          {/* Nume */}
           <div className="feedback-field">
             <label htmlFor="feedback-name">
               Nume (opțional)
@@ -85,6 +90,7 @@ function Feedback() {
             />
           </div>
 
+          {/* Email */}
           <div className="feedback-field">
             <label htmlFor="feedback-email">
               E-mail (opțional)
@@ -104,6 +110,7 @@ function Feedback() {
             </small>
           </div>
 
+          {/* Categorie */}
           <div className="feedback-field">
             <label htmlFor="feedback-type">
               Categoria mesajului *
@@ -137,6 +144,7 @@ function Feedback() {
             </select>
           </div>
 
+          {/* Mesaj */}
           <div className="feedback-field">
             <label htmlFor="feedback-message">
               Mesajul tău *
@@ -157,7 +165,7 @@ function Feedback() {
             </small>
           </div>
 
-          {/* Informare privind datele personale */}
+          {/* Confidentialitate */}
           <div className="feedback-privacy">
 
             <h3>Protecția datelor personale</h3>
@@ -175,6 +183,7 @@ function Feedback() {
               prin serviciul Formspree.
             </p>
 
+            {/* Detalii GDPR */}
             <details className="privacy-details">
               <summary>
                 Mai multe informații despre datele personale
@@ -239,9 +248,9 @@ function Feedback() {
 
               </div>
             </details>
-
           </div>
 
+          {/* Buton trimitere */}
           <button
             className="feedback-submit"
             type="submit"
@@ -252,6 +261,7 @@ function Feedback() {
               : "Trimite mesajul"}
           </button>
 
+          {/* Mesaje status */}
           {status === "success" && (
             <p className="feedback-status success" role="status">
               Mesajul a fost trimis cu succes!

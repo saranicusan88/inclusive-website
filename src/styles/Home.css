@@ -116,8 +116,16 @@
 /* HERO BUTTONS */
 
 .hero-buttons {
+  display: flex;
   gap: 16px;
   margin-top: 26px;
+}
+
+.hero-buttons .home-btn {
+  flex: 1 1 0;
+  min-width: 0;
+  max-width: var(--button-width);
+  padding-inline: clamp(6px, 2vw, 12px);
 }
 
 .home-btn {
@@ -344,12 +352,16 @@
   }
 
   .hero-content {
+    display: flex;
+    flex-direction: column;
     width: 100%;
     padding: 100px 5vw 0;
   }
 
   .hero-visual {
     position: static;
+    order: 1;
+    margin-inline: -5vw;
   }
 
   .hero-image-placeholder {
@@ -384,22 +396,12 @@
     width: calc(100% - 36px);
   }
 
-  .home-hero .hero-layout {
-    padding: 100px 0 56px;
-    grid-template-columns: 5vw minmax(0, 1fr) 5vw;
-  }
-
   .hero-content {
-    display: contents;
-  }
-
-  .hero-content > * {
-    grid-column: 2;
+    display: block;
+    padding-bottom: 56px;
   }
 
   .hero-visual {
-    grid-column: 1 / -1;
-    grid-row: 3;
     margin-bottom: 20px;
   }
 

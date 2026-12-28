@@ -8,12 +8,12 @@ import demoVideo from "../assets/video.mp4";
 function Home() {
   return (
     <>
-    
-      {/* HERO SECTION */}
+
+      {/* Hero */}
       <section className="home-hero">
         <div className="home-container hero-layout">
 
-          {/* Left column */}
+          {/* Prezentare */}
           <div className="hero-content">
             <h1>
               Un prototip
@@ -24,13 +24,26 @@ function Home() {
               Ce este ASST Vest?
             </h2>
 
+            {/* Imagine vesta */}
+            <figure className="hero-visual">
+              <div className="hero-image-placeholder">
+                <LoadingImage
+                  width={1024}
+                  height={683}
+                  src={vestImage}
+                  alt="Prototipul ASST Vest, o vestă neagră cu senzori montați pe partea din față și cu placa electronică și cablurile vizibile în partea de jos."
+                />
+              </div>
+            </figure>
+
+            {/* Descriere */}
             <div className="hero-description">
               <p>
                 ASST Vest detectează obstacolele cu ajutorul senzorilor și avertizează persoanele cu dificultăți de vedere prin vibrații.
               </p>
-
             </div>
 
+            {/* Butoane */}
             <div className="hero-buttons">
               <Link to="/features" className="home-btn btn-primary">
                 Descoperă vesta
@@ -42,23 +55,10 @@ function Home() {
             </div>
           </div>
 
-          <figure className="hero-visual">
-
-            <div className="hero-image-placeholder">
-              <LoadingImage
-                width={1024}
-                height={683}
-                src={vestImage}
-                alt="Prototipul ASST Vest, o vestă neagră cu senzori montați pe partea din față și cu placa electronică și cablurile vizibile în partea de jos."
-              />
-            </div>
-          </figure>
-
         </div>
       </section>
 
-
-      {/* VIDEO SECTION */}
+      {/* Video */}
       <section className="home-demo" id="demo">
         <div className="home-container demo-content">
           <span className="section-eyebrow">
@@ -89,7 +89,7 @@ function Home() {
         </div>
       </section>
 
-      {/* KEY FEATURES */}
+      {/* Functionalitati */}
       <section className="home-features">
         <div className="home-container">
           <div className="features-heading">
@@ -98,9 +98,9 @@ function Home() {
             </span>
 
             <h2>Funcționalitățile principale</h2>
-
           </div>
 
+          {/* Carduri */}
           <div className="features-grid">
             <article className="feature-card">
               <div className="feature-icon" aria-hidden="true">
@@ -134,11 +134,12 @@ function Home() {
               <h3>Vestă adaptabilă anotimpului</h3>
 
               <p>
-               Vesta are două straturi între care poți purta un alt articol de îmbrăcăminte.
+                Vesta are două straturi între care poți purta un alt articol de îmbrăcăminte.
               </p>
             </article>
           </div>
 
+          {/* Link catre Features */}
           <div className="features-action">
             <Link to="/features" className="home-btn btn-primary">
               Vezi toate funcționalitățile

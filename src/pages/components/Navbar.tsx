@@ -4,11 +4,13 @@ import { useEffect, useRef, useState } from "react";
 import "../../styles/Navbar.css";
 
 function Navbar() {
+  // State si referinte
   const [isHidden, setIsHidden] = useState(false);
   const [isOpen, setIsOpen] = useState(false);
   const navRef = useRef<HTMLElement>(null);
   const toggleRef = useRef<HTMLButtonElement>(null);
 
+  // Inchidere meniu mobil
   useEffect(() => {
     if (!isOpen) return;
 
@@ -36,6 +38,7 @@ function Navbar() {
     };
   }, [isOpen]);
 
+  // Ascundere navbar la scroll
   useEffect(() => {
     let previousY = window.scrollY;
     const updateNavbar = () => {
@@ -54,16 +57,18 @@ function Navbar() {
   }, []);
 
   return (
-
     <header
       className={isHidden ? "site-header is-hidden" : "site-header"}
       onFocus={() => setIsHidden(false)}
     >
       <nav ref={navRef} className="navbar" aria-label="Navigare principală">
+
+        {/* Logo */}
         <NavLink to="/" className="navbar-logo" onClick={() => setIsOpen(false)}>
           ASST<span>Vest</span>
         </NavLink>
 
+        {/* Meniu mobil */}
         <button
           ref={toggleRef}
           type="button"
@@ -78,6 +83,7 @@ function Navbar() {
           <span />
         </button>
 
+        {/* Linkuri */}
         <div id="navbar-links" className="navbar-links" onClick={() => setIsOpen(false)}>
           <NavLink to="/" end>Acasă</NavLink>
           <NavLink to="/features">Funcționalități</NavLink>
