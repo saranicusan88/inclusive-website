@@ -116,20 +116,11 @@
 /* HERO BUTTONS */
 
 .hero-buttons {
-  display: flex;
-  align-items: center;
-  flex-wrap: wrap;
   gap: 16px;
   margin-top: 26px;
 }
 
 .home-btn {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-
-  min-height: 54px;
-  padding: 15px 32px;
 
   border: 2px solid transparent;
   border-radius: 0;
@@ -139,7 +130,6 @@
   font-weight: 700;
   line-height: 1.4;
 
-  text-align: center;
   text-decoration: none;
 
   transition:
@@ -434,8 +424,6 @@
   }
 
   .home-btn {
-    min-height: 50px;
-    padding: 13px 22px;
     font-size: 14px;
   }
 

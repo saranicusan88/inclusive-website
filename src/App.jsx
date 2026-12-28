@@ -43,10 +43,18 @@ function App() {
   useEffect(() => {
     document.title = `${currentTitle} | ASST Vest`;
 
-    if (previousPath.current === location.pathname) return;
+    const pageChanged = previousPath.current !== location.pathname;
     previousPath.current = location.pathname;
 
     const main = mainRef.current;
+    const target = location.hash && document.getElementById(location.hash.slice(1));
+    if (target && main?.contains(target)) {
+      target.focus({ preventScroll: true });
+      target.scrollIntoView({ block: "start", behavior: "instant" });
+      return;
+    }
+    if (!pageChanged) return;
+
     const heading = main?.querySelector("h1");
     heading?.setAttribute("tabindex", "-1");
 
@@ -63,7 +71,7 @@ function App() {
     );
 
     return () => transition?.cancel();
-  }, [location.pathname, currentTitle]);
+  }, [location, currentTitle]);
 
   return (
     <>

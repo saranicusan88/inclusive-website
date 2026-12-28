@@ -519,12 +519,6 @@
 /* Same button style as Home */
 
 .features-button {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-
-  min-height: 54px;
-  padding: 15px 32px;
 
   background: var(--button-bg);
   box-shadow: inset 0 0 0 1px #ffe477;
@@ -694,16 +688,11 @@
 /* Navigare prin manual */
 
 .features-step-nav {
-  display: flex;
-  flex-wrap: wrap;
   gap: 16px;
   margin-bottom: 65px;
 }
 
 .features-step-nav a {
-  display: inline-block;
-  padding: 14px 18px;
-
   color: var(--button-text);
   background: var(--button-bg);
   box-shadow: inset 0 0 0 1px #ffe477;
@@ -723,9 +712,6 @@
   outline-offset: 4px;
 }
 
-.features-guide-part {
-  scroll-margin-top: 140px;
-}
 
 .features-vibration-guide p {
   margin: 0;

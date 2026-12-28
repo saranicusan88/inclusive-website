@@ -109,9 +109,9 @@ function Features() {
           className="features-step-nav"
           aria-label="Navigare prin manualul de utilizare"
         >
-          <a href="#pasul-1">1. Poziționarea motoarelor</a>
-          <a href="#pasul-2">2. Semnificația vibrațiilor</a>
-          <a href="#pasul-3">3. Interpretarea semnalelor</a>
+          <Link to="#pasul-1">1. Poziționarea motoarelor</Link>
+          <Link to="#pasul-2">2. Semnificația vibrațiilor</Link>
+          <Link to="#pasul-3">3. Interpretarea semnalelor</Link>
         </nav>
 
           <div className="features-guide-layout">
@@ -122,6 +122,7 @@ function Features() {
               {/* PASUL 1 */}
               <section
                 id="pasul-1"
+                tabIndex={-1}
                 className="features-guide-part"
               >
                 <span className="features-step-number">
@@ -160,6 +161,7 @@ function Features() {
               {/* PASUL 2 */}
               <section
                 id="pasul-2"
+                tabIndex={-1}
                 className="features-guide-part"
               >
                 <span className="features-step-number">
@@ -197,6 +199,7 @@ function Features() {
              {/* PASUL 3 */}
               <section
                 id="pasul-3"
+                tabIndex={-1}
                 className="features-guide-part"
               >
                 <span className="features-step-number">

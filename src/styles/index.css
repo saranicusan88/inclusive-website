@@ -7,6 +7,7 @@
   --button-bg: #765900;
   --button-hover: #604800;
   --button-text: #fff;
+  --button-width: min(17.5rem, 75vw);
   font-family: "Montserrat", sans-serif;
   color: #ffffff;
   background: #10151b;
@@ -33,6 +34,33 @@ body {
   min-width: 320px;
   background: #10151b;
   font-family: "Montserrat", sans-serif;
+}
+
+.hero-buttons,
+.features-step-nav,
+.about-member-contact {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, min(100%, var(--button-width)));
+  grid-auto-rows: 1fr;
+}
+
+.home-btn,
+.features-step-nav a,
+.features-button,
+.technology-github-button,
+.about-member-contact a,
+.about-contact-button,
+.feedback-submit {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: min(100%, var(--button-width));
+  min-height: 3.5rem;
+  padding: 0.5rem 0.75rem;
+  text-align: center;
+  line-height: 1.3;
+  white-space: normal;
+  overflow-wrap: anywhere;
 }
 
 /* FULL WIDTH APPLICATION */
