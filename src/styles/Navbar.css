@@ -1,9 +1,4 @@
-
-/* =========================================
-   ASST VEST - FLOATING GLASS NAVBAR
-   ========================================= */
-
-/* HEADER TRANSPARENT */
+/* HEADER */
 
 .site-header {
   position: fixed;
@@ -12,14 +7,20 @@
   width: 100%;
   z-index: 1000;
 
-  padding: 14px 0;
+  background: #fff;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.08);
+  transition: transform 220ms ease;
 }
 
-/* NAVBAR CAPSULE */
+.site-header.is-hidden {
+  transform: translateY(calc(-100% - 14px));
+  pointer-events: none;
+}
 
-.navbar,
-.navbar-pill {
-  width: min(94%, 1600px);
+.site-header .navbar {
+  position: relative;
+  box-sizing: border-box;
+  width: 100%;
   max-width: 1600px;
   margin: 0 auto;
   padding: 16px 30px;
@@ -29,39 +30,13 @@
   justify-content: space-between;
   gap: 28px;
 
-  background: rgba(16, 21, 27, 0.94);
-
-  backdrop-filter: blur(16px);
-  -webkit-backdrop-filter: blur(16px);
-
-  border: 1px solid rgba(255, 255, 255, 0.18);
-  border-radius: 999px;
-
-  box-shadow: 0 8px 35px rgba(0, 0, 0, 0.18);
-
-  pointer-events: auto;
-  transition:
-    background-color 0.25s ease,
-    backdrop-filter 0.25s ease,
-    border-color 0.25s ease,
-    box-shadow 0.25s ease;
-}
-
-.navbar {
-  position: relative;
-}
-
-.navbar.navbar-scrolled {
-  background: rgba(26, 30, 35, 0.86);
-  backdrop-filter: blur(8px);
-  -webkit-backdrop-filter: blur(8px);
-  border-color: rgba(255, 255, 255, 0.288);
-  box-shadow: 0 6px 24px rgba(0, 0, 0, 0.10);
+  background: #fff;
+  border-radius: 0;
 }
 
 /* LOGO */
 
-.navbar-logo {
+.navbar .navbar-logo {
   display: inline-flex;
   align-items: center;
   flex-shrink: 0;
@@ -71,13 +46,13 @@
   font-weight: 700;
   letter-spacing: -1px;
 
-  color: #ffffff;
+  color: #10151b;
   text-decoration: none;
   white-space: nowrap;
 }
 
 .navbar-logo span {
-  color: #f2c626;
+  color: #856500;
 }
 
 /* NAVIGATION LINKS */
@@ -90,22 +65,22 @@
   gap: 30px;
 }
 
-.navbar-links a {
+.navbar .navbar-links a {
   font-family: "Montserrat", sans-serif;
   font-size: 15px;
   font-weight: 600;
   line-height: 1.4;
 
-  color: #ffffff;
+  color: #10151b;
   text-decoration: none;
   white-space: nowrap;
 
   transition: color 0.2s ease;
 }
 
-.navbar-links a:hover,
-.navbar-links a.active {
-  color: #f2c626;
+.navbar .navbar-links a:hover,
+.navbar .navbar-links a.active {
+  color: #765900;
 }
 
 /* CONTACT BUTTON */
@@ -124,8 +99,9 @@
   min-height: 50px;
   padding: 12px 28px;
 
-  background: #f2c626;
-  color: #10151b;
+  background: var(--button-bg);
+  box-shadow: inset 0 0 0 1px #ffe477;
+  color: var(--button-text);
 
   font-family: "Montserrat", sans-serif;
   font-size: 15px;
@@ -133,7 +109,7 @@
   text-decoration: none;
   white-space: nowrap;
 
-  border-radius: 999px;
+  border-radius: 0;
 
   transition:
     background-color 0.2s ease,
@@ -141,7 +117,7 @@
 }
 
 .navbar-button:hover {
-  background: #ffda4f;
+  background: var(--button-hover);
   transform: translateY(-2px);
 }
 
@@ -158,13 +134,8 @@
 }
 
 @media (max-width: 1100px) {
-  .site-header {
-    padding: 12px 0;
-  }
-
   .site-header .navbar {
     box-sizing: border-box;
-    width: 94%;
     justify-content: space-between;
     padding: 8px 10px 8px 22px;
   }
@@ -183,13 +154,13 @@
     height: 44px;
     padding: 0;
     border: 0;
-    border-radius: 50%;
-    background: #f2c626;
+    border-radius: 0;
+    background: transparent;
     cursor: pointer;
   }
 
   .navbar-toggle:focus-visible {
-    outline: 3px solid white;
+    outline: 3px solid #10151b;
     outline-offset: 3px;
   }
 
@@ -227,9 +198,9 @@
     justify-content: flex-start;
     gap: 4px;
     padding: 12px;
-    background: rgba(16, 21, 27, 0.98);
-    border: 1px solid rgba(255, 255, 255, 0.18);
-    border-radius: 24px;
+    background: #fff;
+    border: 1px solid #e5e7eb;
+    border-radius: 0;
     box-shadow: 0 16px 36px rgba(0, 0, 0, 0.25);
   }
 
@@ -241,7 +212,7 @@
     padding: 14px 16px;
     font-size: 16px;
     white-space: normal;
-    border-radius: 14px;
+    border-radius: 0;
   }
 
   .navbar-links a.active {
@@ -251,6 +222,7 @@
 /* REDUCED MOTION */
 
 @media (prefers-reduced-motion: reduce) {
+  .site-header,
   .navbar-toggle span,
   .navbar-links a,
   .navbar-button {
@@ -260,41 +232,6 @@
   .navbar-button:hover {
     transform: none;
   }
-}
-
-
-
-/* ACCESSIBLE SKIP LINK */
-
-.navbar .skip-link {
-  position: absolute;
-  top: 50%;
-  left: 16px;
-  z-index: 1;
-  transform: translateY(-50%);
-  clip-path: inset(50%);
-
-  display: inline-flex;
-  align-items: center;
-  min-height: 32px;
-  max-width: calc(100% - 76px);
-  padding: 4px 10px;
-  background: #f2c626;
-  color: #10151b;
-  font-family: "Montserrat", sans-serif;
-  font-size: 0.875rem;
-  font-weight: 700;
-  line-height: 1.4;
-  overflow-wrap: anywhere;
-  text-decoration: none;
-
-  border-radius: 8px;
-}
-
-.navbar .skip-link:focus {
-  clip-path: none;
-  outline: 3px solid #ffffff;
-  outline-offset: 2px;
 }
 
 /* Prevent fixed navbar from covering content */

@@ -4,6 +4,9 @@
 /* GLOBAL SETTINGS */
 
 :root {
+  --button-bg: #765900;
+  --button-hover: #604800;
+  --button-text: #fff;
   font-family: "Montserrat", sans-serif;
   color: #ffffff;
   background: #10151b;

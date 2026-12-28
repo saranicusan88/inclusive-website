@@ -15,8 +15,6 @@ function Home() {
 
           {/* Left column */}
           <div className="hero-content">
-         
-
             <h1>
               Un prototip
               <span> în dezvoltare.</span>
@@ -28,11 +26,7 @@ function Home() {
 
             <div className="hero-description">
               <p>
-                ASST Vest este o vestă care ajută persoanele cu dificultăți de vedere să evite obstacolele.
-              </p>
-              <br></br>
-              <p>
-                Senzorii detectează obstacolele din jur și transmit informații despre acestea prin vibrații.
+                ASST Vest detectează obstacolele cu ajutorul senzorilor și avertizează persoanele cu dificultăți de vedere prin vibrații.
               </p>
 
             </div>
@@ -48,31 +42,17 @@ function Home() {
             </div>
           </div>
 
-          {/* Right column - product image */}
-          
-          {/* Product image with accessible description */}
+          <figure className="hero-visual">
 
-      <figure className="hero-visual">
-
-        <div className="hero-image-placeholder">
-          <LoadingImage
-            width={1024}
-            height={683}
-            src={vestImage}
-            alt="Vestă neagră întinsă pe o masă albă."
-          />
-        </div>
-
-        <figcaption className="hero-visual-description">
-          <span>PROTOTIPUL ASST VEST</span>
-
-          <p>
-            Senzorii sunt montați pe partea din față, iar placa
-            electronică și cablurile sunt vizibile în partea de jos.
-          </p>
-        </figcaption>
-
-      </figure>
+            <div className="hero-image-placeholder">
+              <LoadingImage
+                width={1024}
+                height={683}
+                src={vestImage}
+                alt="Prototipul ASST Vest, o vestă neagră cu senzori montați pe partea din față și cu placa electronică și cablurile vizibile în partea de jos."
+              />
+            </div>
+          </figure>
 
         </div>
       </section>

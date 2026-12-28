@@ -10,7 +10,7 @@
   --about-secondary: #c8d0d8;
   --about-muted: #9daab6;
   --about-yellow: #f2c626;
-  --about-purple: #c5b4e9;
+  --about-accent: #ffe477;
   --about-border: rgba(255,255,255,0.2);
 
   min-height: 100vh;
@@ -61,7 +61,7 @@
 }
 
 .about-hero h1 span {
-  color: var(--about-yellow);
+  color: #ffe477;
 }
 
 .about-hero p {
@@ -208,7 +208,7 @@
   --about-text: #10151b;
   --about-secondary: #394553;
   --about-muted: #526170;
-  --about-purple: #7042a6;
+  --about-accent: #765900;
   --about-border: #aab4bf;
 }
 
@@ -284,11 +284,8 @@
   background: var(--about-panel);
 }
 
-.about-member:nth-child(odd) .about-member-contact a {
-  color: var(--about-yellow);
-}
-
 .about-member:nth-child(odd) .about-member-contact a:hover {
+  background: var(--button-hover);
   text-decoration: underline;
 }
 
@@ -306,7 +303,7 @@
 
 .about-member-role {
   margin: 0 0 30px;
-  color: var(--about-purple);
+  color: var(--about-accent);
   font-size: 16px;
   font-weight: 600;
   line-height: 1.6;
@@ -337,10 +334,11 @@
   min-height: 49px;
   padding: 12px 19px;
 
-  background: var(--about-panel);
+  background: var(--button-bg);
+  box-shadow: inset 0 0 0 1px #ffe477;
   border: 1px solid var(--about-border);
 
-  color: var(--about-text);
+  color: var(--button-text);
   font-size: 14px;
   font-weight: 600;
   text-decoration: none;
@@ -352,14 +350,13 @@
   justify-content: center;
 
   min-width: 20px;
-  color: var(--about-yellow);
+  color: inherit;
   font-size: 17px;
   font-weight: 700;
 }
 
 .about-member-contact a:hover {
-  border-color: var(--about-yellow);
-  color: var(--about-yellow);
+  background: var(--button-hover);
 }
 
 .about-member-contact a:focus-visible {
@@ -409,17 +406,18 @@
   min-height: 54px;
   padding: 15px 30px;
 
-  background: var(--about-yellow);
-  border-radius: 999px;
+  background: var(--button-bg);
+  box-shadow: inset 0 0 0 1px #ffe477;
+  border-radius: 0;
 
-  color: #10151b;
+  color: var(--button-text);
   font-size: 15px;
   font-weight: 700;
   text-decoration: none;
 }
 
 .about-contact-button:hover {
-  background: #ffda4f;
+  background: var(--button-hover);
 }
 
 .about-contact-button:focus-visible {

@@ -49,7 +49,7 @@ function Feedback() {
             PĂREREA TA CONTEAZĂ
           </span>
 
-          <h1>Ajută-ne să îmbunătățim ASST Vest.</h1>
+          <h1>Ajută-ne să îmbunătățim <span>ASST Vest.</span></h1>
 
           <p>
             ASST Vest este un prototip în dezvoltare.

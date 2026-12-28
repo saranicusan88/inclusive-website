@@ -4,7 +4,7 @@ import { useEffect, useRef, useState } from "react";
 import "../../styles/Navbar.css";
 
 function Navbar() {
-  const [isScrolled, setIsScrolled] = useState(false);
+  const [isHidden, setIsHidden] = useState(false);
   const [isOpen, setIsOpen] = useState(false);
   const navRef = useRef<HTMLElement>(null);
   const toggleRef = useRef<HTMLButtonElement>(null);
@@ -37,11 +37,17 @@ function Navbar() {
   }, [isOpen]);
 
   useEffect(() => {
+    let previousY = window.scrollY;
     const updateNavbar = () => {
-      setIsScrolled(window.scrollY > 24);
+      const y = Math.max(0, window.scrollY);
+      if (y > 24 && Math.abs(y - previousY) < 6) return;
+
+      const hide = y > 24 && y > previousY;
+      previousY = y;
+      setIsHidden(hide);
+      if (hide) setIsOpen(false);
     };
 
-    updateNavbar();
     window.addEventListener("scroll", updateNavbar, { passive: true });
 
     return () => window.removeEventListener("scroll", updateNavbar);
@@ -49,12 +55,11 @@ function Navbar() {
 
   return (
 
-    <header className="site-header">
-      <nav ref={navRef} className={`navbar${isScrolled ? " navbar-scrolled" : ""}`} aria-label="Navigare principală">
-        <a href="#main-content" className="skip-link">
-          Sari la conținutul principal
-        </a>
-
+    <header
+      className={isHidden ? "site-header is-hidden" : "site-header"}
+      onFocus={() => setIsHidden(false)}
+    >
+      <nav ref={navRef} className="navbar" aria-label="Navigare principală">
         <NavLink to="/" className="navbar-logo" onClick={() => setIsOpen(false)}>
           ASST<span>Vest</span>
         </NavLink>

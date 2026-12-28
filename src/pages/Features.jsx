@@ -349,24 +349,6 @@ function Features() {
           </figure>
         </section>
 
-        {/* NOTA FINALA */}
-        <section
-          className="features-final-note"
-          aria-labelledby="features-final-title"
-        >
-          <h2 id="features-final-title">
-            Un prototip în dezvoltare.
-          </h2>
-
-          <p>
-            ASST Vest este un proiect experimental.
-            Funcționalitățile necesită testare
-            și îmbunătățiri suplimentare.
-            Vestă nu înlocuiește bastonul alb
-            sau alte mijloace consacrate de mobilitate.
-          </p>
-        </section>
-
       </div>
     </div>
   );

@@ -10,7 +10,7 @@
   --tech-secondary: #c8d0d8;
   --tech-muted: #9daab6;
   --tech-yellow: #f2c626;
-  --tech-purple: #c5b4e9;
+  --tech-accent: #ffe477;
   --tech-border: rgba(255,255,255,0.2);
 
   min-height: 100vh;
@@ -59,7 +59,7 @@
 }
 
 .technology-hero h1 span {
-  color: var(--tech-yellow);
+  color: #ffe477;
 }
 
 .technology-hero p {
@@ -168,7 +168,7 @@
 }
 
 .technology-connections[open] {
-  border-color: var(--tech-purple);
+  border-color: var(--tech-accent);
 }
 
 .technology-connections-content {
@@ -305,7 +305,7 @@
 .technology-component-number {
   display: block;
   margin-bottom: 25px;
-  color: var(--tech-purple);
+  color: var(--tech-accent);
   font-size: 13px;
   font-weight: 700;
   letter-spacing: 1.4px;
@@ -429,9 +429,7 @@
 }
 
 .technology-github .technology-eyebrow {
-  width: fit-content;
-  padding: 6px 10px;
-  background: #10151b;
+  color: #000;
 }
 
 .technology-github h2 {
@@ -458,16 +456,18 @@
   min-height: 54px;
   padding: 15px 32px;
 
-  background: #10151b;
-  color: var(--tech-yellow);
+  background: var(--button-bg);
+  box-shadow: inset 0 0 0 1px #ffe477;
+  color: var(--button-text);
 
-  border-radius: 999px;
+  border-radius: 0;
   font-size: 15px;
   font-weight: 700;
   text-decoration: none;
 }
 
 .technology-github-button:hover {
+  background: var(--button-hover);
   text-decoration: underline;
 }
 
