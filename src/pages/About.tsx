@@ -192,7 +192,7 @@ function About() {
                 {/* Informațiile MEMBRULUI */}
                 <div className="about-member-info">
                   <span className="about-member-number">
-                    {index + 1}.
+                    2.{index + 1}
                   </span>
 
                   <h3 id={`member-${membru.id}`}>

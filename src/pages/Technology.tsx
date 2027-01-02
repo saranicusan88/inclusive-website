@@ -298,7 +298,7 @@ function Technology() {
 
             <div className="technology-connections-content">
 
-              <h3>1. Senzorii ultrasonici HC-SR04</h3>
+              <h3>1.1 Senzorii ultrasonici HC-SR04</h3>
 
               <div
                 className="technology-table-wrap"
@@ -336,7 +336,7 @@ function Technology() {
                 rezistiv adecvat.
               </p>
 
-              <h3>2. VL53L5CX și GY-9255</h3>
+              <h3>1.2 VL53L5CX și GY-9255</h3>
 
               <div
                 className="technology-table-wrap"
@@ -385,7 +385,7 @@ function Technology() {
                 modulele acceptă aceeași tensiune.
               </p>
 
-              <h3>3. Driverele DRV8833</h3>
+              <h3>1.3 Driverele DRV8833</h3>
 
               <div
                 className="technology-table-wrap"
@@ -463,7 +463,7 @@ function Technology() {
               {/* TEXT - Stânga */}
               <div className="technology-component-text">
                 <span className="technology-component-number">
-                  {componenta.numar}. {componenta.categorie}
+                  2.{componenta.numar} {componenta.categorie}
                 </span>
 
                 <h3 id={`component-${componenta.id}`}>

@@ -4,6 +4,7 @@ import "../styles/Home.css";
 import vestImage from "../assets/vest.jpg";
 import LoadingImage from "./components/LoadingImage";
 import demoVideo from "../assets/video.mp4";
+import demoPoster from "../assets/video-poster.jpg";
 
 function Home() {
   return (
@@ -74,6 +75,7 @@ function Home() {
           <div className="video-placeholder">
             <video
               src={demoVideo}
+              poster={demoPoster}
               title="Demonstrație video a vestei ASST Vest"
               controls
               playsInline
